@@ -1,0 +1,2283 @@
+{
+  "by_split_field_layout": [
+    {
+      "split": "test",
+      "field": "buyer",
+      "layout": "annexure",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-3-2",
+        "synthetic-4-1",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "buyer",
+      "layout": "assessment",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-9-1"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "buyer",
+      "layout": "registry",
+      "spans": 1,
+      "aligned": 1,
+      "independent_properties": 1,
+      "property_ids": [
+        "synthetic-4-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "document_date",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-3",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "document_date",
+      "layout": "assessment",
+      "spans": 10,
+      "aligned": 10,
+      "independent_properties": 10,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "document_date",
+      "layout": "registry",
+      "spans": 11,
+      "aligned": 11,
+      "independent_properties": 11,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "document_date",
+      "layout": "unseen register",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-2",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "owner",
+      "layout": "annexure",
+      "spans": 4,
+      "aligned": 4,
+      "independent_properties": 4,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-4-0",
+        "synthetic-4-3",
+        "synthetic-9-1"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "owner",
+      "layout": "assessment",
+      "spans": 5,
+      "aligned": 5,
+      "independent_properties": 5,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-3",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "owner",
+      "layout": "registry",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-3-2",
+        "synthetic-4-1",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "party_address",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-3",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "party_address",
+      "layout": "assessment",
+      "spans": 10,
+      "aligned": 10,
+      "independent_properties": 10,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "party_address",
+      "layout": "registry",
+      "spans": 11,
+      "aligned": 11,
+      "independent_properties": 11,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "party_address",
+      "layout": "unseen register",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-2",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "person",
+      "layout": "annexure",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-3-3",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "person",
+      "layout": "assessment",
+      "spans": 1,
+      "aligned": 1,
+      "independent_properties": 1,
+      "property_ids": [
+        "synthetic-4-1"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "person",
+      "layout": "registry",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-4-3",
+        "synthetic-9-1"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "person",
+      "layout": "unseen register",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-2",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "pin",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-3",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "pin",
+      "layout": "assessment",
+      "spans": 10,
+      "aligned": 10,
+      "independent_properties": 10,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "pin",
+      "layout": "registry",
+      "spans": 11,
+      "aligned": 11,
+      "independent_properties": 11,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "pin",
+      "layout": "unseen register",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-2",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "plot",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "reading_differs": 1,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-3",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "plot",
+      "layout": "assessment",
+      "spans": 9,
+      "aligned": 9,
+      "reading_differs": 3,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "plot",
+      "layout": "registry",
+      "spans": 10,
+      "aligned": 10,
+      "independent_properties": 10,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "plot",
+      "layout": "unseen register",
+      "spans": 5,
+      "aligned": 5,
+      "independent_properties": 5,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_address",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-3",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_address",
+      "layout": "assessment",
+      "spans": 10,
+      "aligned": 10,
+      "independent_properties": 10,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_address",
+      "layout": "registry",
+      "spans": 11,
+      "aligned": 11,
+      "independent_properties": 11,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_address",
+      "layout": "unseen register",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-2",
+        "synthetic-4-0",
+        "synthetic-4-2",
+        "synthetic-9-0",
+        "synthetic-9-2"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_id",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-1",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-0",
+        "synthetic-4-1",
+        "synthetic-4-3",
+        "synthetic-9-1",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_id",
+      "layout": "assessment",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-1",
+        "synthetic-4-0",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-1"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_id",
+      "layout": "registry",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-2",
+        "synthetic-3-3",
+        "synthetic-4-1",
+        "synthetic-4-2",
+        "synthetic-4-3",
+        "synthetic-9-0",
+        "synthetic-9-2",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "property_id",
+      "layout": "unseen register",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-4-0",
+        "synthetic-9-0"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "purchaser",
+      "layout": "assessment",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-4-0",
+        "synthetic-4-3"
+      ]
+    },
+    {
+      "split": "test",
+      "field": "purchaser",
+      "layout": "registry",
+      "spans": 4,
+      "aligned": 4,
+      "independent_properties": 4,
+      "property_ids": [
+        "synthetic-3-0",
+        "synthetic-3-3",
+        "synthetic-9-0",
+        "synthetic-9-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "buyer",
+      "layout": "annexure",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-1-1",
+        "synthetic-6-2",
+        "synthetic-7-1"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "buyer",
+      "layout": "assessment",
+      "spans": 5,
+      "aligned": 5,
+      "independent_properties": 5,
+      "property_ids": [
+        "synthetic-11-2",
+        "synthetic-2-2",
+        "synthetic-5-2",
+        "synthetic-6-1",
+        "synthetic-8-2"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "buyer",
+      "layout": "registry",
+      "spans": 6,
+      "aligned": 6,
+      "independent_properties": 6,
+      "property_ids": [
+        "synthetic-1-2",
+        "synthetic-11-1",
+        "synthetic-2-1",
+        "synthetic-5-1",
+        "synthetic-7-2",
+        "synthetic-8-1"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "document_date",
+      "layout": "annexure",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "document_date",
+      "layout": "assessment",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "document_date",
+      "layout": "registry",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "owner",
+      "layout": "annexure",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-3",
+        "synthetic-11-2",
+        "synthetic-2-2",
+        "synthetic-5-2",
+        "synthetic-6-1",
+        "synthetic-7-0",
+        "synthetic-7-3",
+        "synthetic-8-2"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "owner",
+      "layout": "assessment",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-1-2",
+        "synthetic-11-1",
+        "synthetic-2-1",
+        "synthetic-5-1",
+        "synthetic-6-0",
+        "synthetic-6-3",
+        "synthetic-7-2",
+        "synthetic-8-1"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "owner",
+      "layout": "registry",
+      "spans": 11,
+      "aligned": 11,
+      "independent_properties": 11,
+      "property_ids": [
+        "synthetic-1-1",
+        "synthetic-11-0",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-3",
+        "synthetic-6-2",
+        "synthetic-7-1",
+        "synthetic-8-0",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "party_address",
+      "layout": "annexure",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "party_address",
+      "layout": "assessment",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "party_address",
+      "layout": "registry",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "person",
+      "layout": "annexure",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-1-2",
+        "synthetic-11-1",
+        "synthetic-2-1",
+        "synthetic-5-1",
+        "synthetic-6-0",
+        "synthetic-6-3",
+        "synthetic-7-2",
+        "synthetic-8-1"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "person",
+      "layout": "assessment",
+      "spans": 11,
+      "aligned": 11,
+      "independent_properties": 11,
+      "property_ids": [
+        "synthetic-1-1",
+        "synthetic-11-0",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-3",
+        "synthetic-6-2",
+        "synthetic-7-1",
+        "synthetic-8-0",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "person",
+      "layout": "registry",
+      "spans": 9,
+      "aligned": 9,
+      "independent_properties": 9,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-3",
+        "synthetic-11-2",
+        "synthetic-2-2",
+        "synthetic-5-2",
+        "synthetic-6-1",
+        "synthetic-7-0",
+        "synthetic-7-3",
+        "synthetic-8-2"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "pin",
+      "layout": "annexure",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "pin",
+      "layout": "assessment",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "pin",
+      "layout": "registry",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "plot",
+      "layout": "annexure",
+      "spans": 28,
+      "aligned": 28,
+      "reading_differs": 4,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "plot",
+      "layout": "assessment",
+      "spans": 26,
+      "aligned": 26,
+      "reading_differs": 6,
+      "independent_properties": 26,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "plot",
+      "layout": "registry",
+      "spans": 26,
+      "aligned": 26,
+      "independent_properties": 26,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "property_address",
+      "layout": "annexure",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "property_address",
+      "layout": "assessment",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "property_address",
+      "layout": "registry",
+      "spans": 28,
+      "aligned": 28,
+      "independent_properties": 28,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "property_id",
+      "layout": "annexure",
+      "spans": 22,
+      "aligned": 22,
+      "reading_differs": 1,
+      "independent_properties": 22,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-1",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "property_id",
+      "layout": "assessment",
+      "spans": 22,
+      "aligned": 22,
+      "independent_properties": 22,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-2",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-2",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-2",
+        "synthetic-5-3",
+        "synthetic-6-1",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-2",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "property_id",
+      "layout": "registry",
+      "spans": 23,
+      "aligned": 23,
+      "independent_properties": 23,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-1",
+        "synthetic-1-2",
+        "synthetic-1-3",
+        "synthetic-11-0",
+        "synthetic-11-1",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-1",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-1",
+        "synthetic-5-3",
+        "synthetic-6-0",
+        "synthetic-6-2",
+        "synthetic-6-3",
+        "synthetic-7-0",
+        "synthetic-7-1",
+        "synthetic-7-2",
+        "synthetic-7-3",
+        "synthetic-8-0",
+        "synthetic-8-1",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "purchaser",
+      "layout": "annexure",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-11-0",
+        "synthetic-11-3",
+        "synthetic-2-0",
+        "synthetic-2-3",
+        "synthetic-5-0",
+        "synthetic-5-3",
+        "synthetic-8-0",
+        "synthetic-8-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "purchaser",
+      "layout": "assessment",
+      "spans": 4,
+      "aligned": 4,
+      "independent_properties": 4,
+      "property_ids": [
+        "synthetic-1-0",
+        "synthetic-1-3",
+        "synthetic-7-0",
+        "synthetic-7-3"
+      ]
+    },
+    {
+      "split": "train",
+      "field": "purchaser",
+      "layout": "registry",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-6-0",
+        "synthetic-6-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "buyer",
+      "layout": "annexure",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-0-2",
+        "synthetic-10-1"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "buyer",
+      "layout": "assessment",
+      "spans": 1,
+      "aligned": 1,
+      "independent_properties": 1,
+      "property_ids": [
+        "synthetic-0-1"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "buyer",
+      "layout": "registry",
+      "spans": 1,
+      "aligned": 1,
+      "independent_properties": 1,
+      "property_ids": [
+        "synthetic-10-2"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "document_date",
+      "layout": "annexure",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "document_date",
+      "layout": "assessment",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "document_date",
+      "layout": "registry",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "owner",
+      "layout": "annexure",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-0-1",
+        "synthetic-10-0",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "owner",
+      "layout": "assessment",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-3",
+        "synthetic-10-2"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "owner",
+      "layout": "registry",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-0-2",
+        "synthetic-10-1"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "party_address",
+      "layout": "annexure",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "party_address",
+      "layout": "assessment",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "party_address",
+      "layout": "registry",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "person",
+      "layout": "annexure",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-3",
+        "synthetic-10-2"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "person",
+      "layout": "assessment",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-0-2",
+        "synthetic-10-1"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "person",
+      "layout": "registry",
+      "spans": 3,
+      "aligned": 3,
+      "independent_properties": 3,
+      "property_ids": [
+        "synthetic-0-1",
+        "synthetic-10-0",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "pin",
+      "layout": "annexure",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "pin",
+      "layout": "assessment",
+      "spans": 8,
+      "aligned": 8,
+      "reading_differs": 2,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "pin",
+      "layout": "registry",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "plot",
+      "layout": "annexure",
+      "spans": 7,
+      "aligned": 7,
+      "reading_differs": 1,
+      "independent_properties": 7,
+      "property_ids": [
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "plot",
+      "layout": "assessment",
+      "spans": 8,
+      "aligned": 8,
+      "reading_differs": 3,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "plot",
+      "layout": "registry",
+      "spans": 7,
+      "aligned": 7,
+      "independent_properties": 7,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "property_address",
+      "layout": "annexure",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "property_address",
+      "layout": "assessment",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "property_address",
+      "layout": "registry",
+      "spans": 8,
+      "aligned": 8,
+      "independent_properties": 8,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "property_id",
+      "layout": "annexure",
+      "spans": 7,
+      "aligned": 7,
+      "independent_properties": 7,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-1",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "property_id",
+      "layout": "assessment",
+      "spans": 4,
+      "aligned": 4,
+      "reading_differs": 1,
+      "independent_properties": 4,
+      "property_ids": [
+        "synthetic-0-1",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "property_id",
+      "layout": "registry",
+      "spans": 7,
+      "aligned": 7,
+      "independent_properties": 7,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-2",
+        "synthetic-0-3",
+        "synthetic-10-0",
+        "synthetic-10-1",
+        "synthetic-10-2",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "purchaser",
+      "layout": "assessment",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-10-0",
+        "synthetic-10-3"
+      ]
+    },
+    {
+      "split": "validation",
+      "field": "purchaser",
+      "layout": "registry",
+      "spans": 2,
+      "aligned": 2,
+      "independent_properties": 2,
+      "property_ids": [
+        "synthetic-0-0",
+        "synthetic-0-3"
+      ]
+    }
+  ],
+  "by_split_field": [
+    {
+      "split": "train",
+      "field": "buyer",
+      "properties": 14,
+      "spans": 14
+    },
+    {
+      "split": "train",
+      "field": "purchaser",
+      "properties": 14,
+      "spans": 14
+    },
+    {
+      "split": "train",
+      "field": "owner",
+      "properties": 28,
+      "spans": 28
+    },
+    {
+      "split": "train",
+      "field": "person",
+      "properties": 28,
+      "spans": 28
+    },
+    {
+      "split": "train",
+      "field": "organization",
+      "properties": 0,
+      "spans": 0
+    },
+    {
+      "split": "train",
+      "field": "property_id",
+      "properties": 28,
+      "spans": 67
+    },
+    {
+      "split": "train",
+      "field": "plot",
+      "properties": 28,
+      "spans": 80
+    },
+    {
+      "split": "train",
+      "field": "property_address",
+      "properties": 28,
+      "spans": 84
+    },
+    {
+      "split": "train",
+      "field": "party_address",
+      "properties": 28,
+      "spans": 84
+    },
+    {
+      "split": "train",
+      "field": "address",
+      "properties": 0,
+      "spans": 0
+    },
+    {
+      "split": "train",
+      "field": "pin",
+      "properties": 28,
+      "spans": 84
+    },
+    {
+      "split": "train",
+      "field": "document_date",
+      "properties": 28,
+      "spans": 84
+    },
+    {
+      "split": "validation",
+      "field": "buyer",
+      "properties": 4,
+      "spans": 4
+    },
+    {
+      "split": "validation",
+      "field": "purchaser",
+      "properties": 4,
+      "spans": 4
+    },
+    {
+      "split": "validation",
+      "field": "owner",
+      "properties": 8,
+      "spans": 8
+    },
+    {
+      "split": "validation",
+      "field": "person",
+      "properties": 8,
+      "spans": 8
+    },
+    {
+      "split": "validation",
+      "field": "organization",
+      "properties": 0,
+      "spans": 0
+    },
+    {
+      "split": "validation",
+      "field": "property_id",
+      "properties": 8,
+      "spans": 18
+    },
+    {
+      "split": "validation",
+      "field": "plot",
+      "properties": 8,
+      "spans": 22
+    },
+    {
+      "split": "validation",
+      "field": "property_address",
+      "properties": 8,
+      "spans": 24
+    },
+    {
+      "split": "validation",
+      "field": "party_address",
+      "properties": 8,
+      "spans": 24
+    },
+    {
+      "split": "validation",
+      "field": "address",
+      "properties": 0,
+      "spans": 0
+    },
+    {
+      "split": "validation",
+      "field": "pin",
+      "properties": 8,
+      "spans": 24
+    },
+    {
+      "split": "validation",
+      "field": "document_date",
+      "properties": 8,
+      "spans": 24
+    },
+    {
+      "split": "test",
+      "field": "buyer",
+      "properties": 6,
+      "spans": 6
+    },
+    {
+      "split": "test",
+      "field": "purchaser",
+      "properties": 6,
+      "spans": 6
+    },
+    {
+      "split": "test",
+      "field": "owner",
+      "properties": 12,
+      "spans": 12
+    },
+    {
+      "split": "test",
+      "field": "person",
+      "properties": 12,
+      "spans": 12
+    },
+    {
+      "split": "test",
+      "field": "organization",
+      "properties": 0,
+      "spans": 0
+    },
+    {
+      "split": "test",
+      "field": "property_id",
+      "properties": 12,
+      "spans": 27
+    },
+    {
+      "split": "test",
+      "field": "plot",
+      "properties": 12,
+      "spans": 33
+    },
+    {
+      "split": "test",
+      "field": "property_address",
+      "properties": 12,
+      "spans": 36
+    },
+    {
+      "split": "test",
+      "field": "party_address",
+      "properties": 12,
+      "spans": 36
+    },
+    {
+      "split": "test",
+      "field": "address",
+      "properties": 0,
+      "spans": 0
+    },
+    {
+      "split": "test",
+      "field": "pin",
+      "properties": 12,
+      "spans": 36
+    },
+    {
+      "split": "test",
+      "field": "document_date",
+      "properties": 12,
+      "spans": 36
+    }
+  ],
+  "alignment_differences": [
+    {
+      "page": "data/corpus/G5LMN50DD7.pdf#page=1",
+      "field": "plot",
+      "printed": "20 / 2",
+      "aligned_text": "20/2"
+    },
+    {
+      "page": "data/corpus/RPV3PMNRO8.pdf#page=1",
+      "field": "pin",
+      "printed": "618030",
+      "aligned_text": "618030:"
+    },
+    {
+      "page": "data/corpus/DYHASM68TI.pdf#page=1",
+      "field": "property_id",
+      "printed": "nl 20/17",
+      "aligned_text": "ni 20/17"
+    },
+    {
+      "page": "data/corpus/DYHASM68TI.pdf#page=1",
+      "field": "plot",
+      "printed": "20 / 17",
+      "aligned_text": "20/ 17"
+    },
+    {
+      "page": "data/corpus/DYHASM68TI.pdf#page=1",
+      "field": "pin",
+      "printed": "618030",
+      "aligned_text": "618030:"
+    },
+    {
+      "page": "data/corpus/25FTRCS7ZQ.pdf#page=2",
+      "field": "plot",
+      "printed": "21 / 2",
+      "aligned_text": "21/2"
+    },
+    {
+      "page": "data/corpus/TUEMP77PNH.pdf#page=1",
+      "field": "plot",
+      "printed": "21 / 12",
+      "aligned_text": "21/12"
+    },
+    {
+      "page": "data/corpus/4Z3744SHEV.pdf#page=1",
+      "field": "plot",
+      "printed": "22 / 7",
+      "aligned_text": "22 /7"
+    },
+    {
+      "page": "data/corpus/48VW1X55LL.pdf#page=2",
+      "field": "plot",
+      "printed": "22 / 12",
+      "aligned_text": "22/ 12"
+    },
+    {
+      "page": "data/corpus/3HVY575X83.pdf#page=1",
+      "field": "plot",
+      "printed": "24 / 12",
+      "aligned_text": "24/12"
+    },
+    {
+      "page": "data/corpus/WOU0KR7DYK.pdf#page=2",
+      "field": "plot",
+      "printed": "24 / 17",
+      "aligned_text": "24/17"
+    },
+    {
+      "page": "data/corpus/GR18RDGSG3.pdf#page=1",
+      "field": "plot",
+      "printed": "25 / 7",
+      "aligned_text": "25/7"
+    },
+    {
+      "page": "data/corpus/L8LZIZC7K9.pdf#page=2",
+      "field": "plot",
+      "printed": "25 / 12",
+      "aligned_text": "25/ 12"
+    },
+    {
+      "page": "data/corpus/EEJRUS1BSO.pdf#page=1",
+      "field": "plot",
+      "printed": "26 / 2",
+      "aligned_text": "26/2"
+    },
+    {
+      "page": "data/corpus/TDR7B0F2YC.pdf#page=2",
+      "field": "plot",
+      "printed": "27 / 17",
+      "aligned_text": "27/ 17"
+    },
+    {
+      "page": "data/corpus/0CZ36XTTIB.pdf#page=1",
+      "field": "plot",
+      "printed": "28 / 7",
+      "aligned_text": "28 /7"
+    },
+    {
+      "page": "data/corpus/HU6UODXTRT.pdf#page=2",
+      "field": "property_id",
+      "printed": "nl 28/12",
+      "aligned_text": "ni 28/12"
+    },
+    {
+      "page": "data/corpus/EUJRMYRND6.pdf#page=1",
+      "field": "plot",
+      "printed": "29 / 2",
+      "aligned_text": "29/2"
+    },
+    {
+      "page": "data/corpus/O9LPK71OV9.pdf#page=1",
+      "field": "plot",
+      "printed": "29 / 17",
+      "aligned_text": "29/ 17"
+    },
+    {
+      "page": "data/corpus/L7QUYTK7CK.pdf#page=2",
+      "field": "plot",
+      "printed": "30 / 2",
+      "aligned_text": "30 /2"
+    },
+    {
+      "page": "data/corpus/3O3R1Z6DOS.pdf#page=1",
+      "field": "plot",
+      "printed": "30 / 12",
+      "aligned_text": "30/12"
+    },
+    {
+      "page": "data/corpus/28404MS5PA.pdf#page=1",
+      "field": "plot",
+      "printed": "31 / 7",
+      "aligned_text": "31/7"
+    }
+  ],
+  "provenance": "Generator spans with geometric alignment; sample overlays for visual review."
+}

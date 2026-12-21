@@ -1,0 +1,17 @@
+{
+  "id": "logistic-property-v1",
+  "intercept": -4.487436966539989,
+  "weights": {
+    "id_similarity": -0.09939540687150449,
+    "id_exact": 3.2233208274044087,
+    "address_similarity": 0.296812461402279,
+    "plot_exact": 5.2115391609810215,
+    "pin_exact": -0.007896475793280563,
+    "missing_id": 0.7233508382734194,
+    "missing_plot": 1.4094734724646183,
+    "missing_address": 0.0,
+    "missing_pin": 0.0
+  },
+  "lower": 0.15,
+  "upper": 0.55
+}

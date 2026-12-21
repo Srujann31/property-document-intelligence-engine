@@ -1,0 +1,1528 @@
+{
+  "seed": 6825,
+  "stress_seed": 6826,
+  "inventory": {
+    "train": {
+      "properties": 28,
+      "sources": 84,
+      "renderings": 84,
+      "layouts": {
+        "assessment": 28,
+        "annexure": 28,
+        "registry": 28
+      },
+      "pages": {
+        "ocr": 56,
+        "embedded": 56
+      },
+      "positive_pairs": 84,
+      "hard_negative_pairs": 378
+    },
+    "validation": {
+      "properties": 8,
+      "sources": 24,
+      "renderings": 24,
+      "layouts": {
+        "registry": 8,
+        "assessment": 8,
+        "annexure": 8
+      },
+      "pages": {
+        "embedded": 16,
+        "ocr": 16
+      },
+      "positive_pairs": 24,
+      "hard_negative_pairs": 108
+    },
+    "test": {
+      "properties": 12,
+      "sources": 36,
+      "renderings": 36,
+      "layouts": {
+        "registry": 11,
+        "assessment": 10,
+        "unseen register": 6,
+        "annexure": 9
+      },
+      "pages": {
+        "embedded": 24,
+        "ocr": 24
+      },
+      "positive_pairs": 36,
+      "hard_negative_pairs": 162
+    },
+    "all": {
+      "properties": 48,
+      "sources": 144,
+      "renderings": 144,
+      "layouts": {
+        "registry": 47,
+        "assessment": 46,
+        "annexure": 45,
+        "unseen register": 6
+      },
+      "pages": {
+        "embedded": 96,
+        "ocr": 96
+      },
+      "positive_pairs": 144,
+      "hard_negative_pairs": 648
+    },
+    "stress": {
+      "properties": 12,
+      "sources": 36,
+      "renderings": 36,
+      "layouts": {
+        "unseen register": 36
+      },
+      "pages": {
+        "embedded": 24,
+        "ocr": 24
+      },
+      "positive_pairs": 36,
+      "hard_negative_pairs": 162
+    }
+  },
+  "assignments": [
+    {
+      "file": "EO4AXUM3H2.pdf",
+      "source_id": "EO4AXUM3H2",
+      "property": "synthetic-0-0",
+      "block": 0,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "G5LMN50DD7.pdf",
+      "source_id": "G5LMN50DD7",
+      "property": "synthetic-0-0",
+      "block": 0,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "JYPMNRCBN5.pdf",
+      "source_id": "JYPMNRCBN5",
+      "property": "synthetic-0-0",
+      "block": 0,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "RPV3PMNRO8.pdf",
+      "source_id": "RPV3PMNRO8",
+      "property": "synthetic-0-1",
+      "block": 0,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "2JGKIG6FW6.pdf",
+      "source_id": "2JGKIG6FW6",
+      "property": "synthetic-0-1",
+      "block": 0,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "92G6A6SR5S.pdf",
+      "source_id": "92G6A6SR5S",
+      "property": "synthetic-0-1",
+      "block": 0,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "KMWJ75Y8UC.pdf",
+      "source_id": "KMWJ75Y8UC",
+      "property": "synthetic-0-2",
+      "block": 0,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "ML3JX0HX73.pdf",
+      "source_id": "ML3JX0HX73",
+      "property": "synthetic-0-2",
+      "block": 0,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "7ME616MVJ3.pdf",
+      "source_id": "7ME616MVJ3",
+      "property": "synthetic-0-2",
+      "block": 0,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "U74FCKPDEC.pdf",
+      "source_id": "U74FCKPDEC",
+      "property": "synthetic-0-3",
+      "block": 0,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "DYHASM68TI.pdf",
+      "source_id": "DYHASM68TI",
+      "property": "synthetic-0-3",
+      "block": 0,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "5K03ZI1I9A.pdf",
+      "source_id": "5K03ZI1I9A",
+      "property": "synthetic-0-3",
+      "block": 0,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "DJIJHT9C9R.pdf",
+      "source_id": "DJIJHT9C9R",
+      "property": "synthetic-1-0",
+      "block": 1,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "25FTRCS7ZQ.pdf",
+      "source_id": "25FTRCS7ZQ",
+      "property": "synthetic-1-0",
+      "block": 1,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "2QRHD8651J.pdf",
+      "source_id": "2QRHD8651J",
+      "property": "synthetic-1-0",
+      "block": 1,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "QFVBYVW7YN.pdf",
+      "source_id": "QFVBYVW7YN",
+      "property": "synthetic-1-1",
+      "block": 1,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "WUDZJL3VYY.pdf",
+      "source_id": "WUDZJL3VYY",
+      "property": "synthetic-1-1",
+      "block": 1,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "U1OVB3FL2K.pdf",
+      "source_id": "U1OVB3FL2K",
+      "property": "synthetic-1-1",
+      "block": 1,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "D541A922SX.pdf",
+      "source_id": "D541A922SX",
+      "property": "synthetic-1-2",
+      "block": 1,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "TUEMP77PNH.pdf",
+      "source_id": "TUEMP77PNH",
+      "property": "synthetic-1-2",
+      "block": 1,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "YLB9FGPK97.pdf",
+      "source_id": "YLB9FGPK97",
+      "property": "synthetic-1-2",
+      "block": 1,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "S2L0ZKPGT8.pdf",
+      "source_id": "S2L0ZKPGT8",
+      "property": "synthetic-1-3",
+      "block": 1,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "54MN9BL0WE.pdf",
+      "source_id": "54MN9BL0WE",
+      "property": "synthetic-1-3",
+      "block": 1,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "VLBMXSVVDS.pdf",
+      "source_id": "VLBMXSVVDS",
+      "property": "synthetic-1-3",
+      "block": 1,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "NDPBSE0AKL.pdf",
+      "source_id": "NDPBSE0AKL",
+      "property": "synthetic-2-0",
+      "block": 2,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "DPO3UHVK4R.pdf",
+      "source_id": "DPO3UHVK4R",
+      "property": "synthetic-2-0",
+      "block": 2,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "RH8276E66I.pdf",
+      "source_id": "RH8276E66I",
+      "property": "synthetic-2-0",
+      "block": 2,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "CICQ9XY9MN.pdf",
+      "source_id": "CICQ9XY9MN",
+      "property": "synthetic-2-1",
+      "block": 2,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "4Z3744SHEV.pdf",
+      "source_id": "4Z3744SHEV",
+      "property": "synthetic-2-1",
+      "block": 2,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "I0WD55665N.pdf",
+      "source_id": "I0WD55665N",
+      "property": "synthetic-2-1",
+      "block": 2,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "013SRAG09R.pdf",
+      "source_id": "013SRAG09R",
+      "property": "synthetic-2-2",
+      "block": 2,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "48VW1X55LL.pdf",
+      "source_id": "48VW1X55LL",
+      "property": "synthetic-2-2",
+      "block": 2,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "TE2YFFHO0E.pdf",
+      "source_id": "TE2YFFHO0E",
+      "property": "synthetic-2-2",
+      "block": 2,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "4TEO7XS1WT.pdf",
+      "source_id": "4TEO7XS1WT",
+      "property": "synthetic-2-3",
+      "block": 2,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "UU7CEWU2NP.pdf",
+      "source_id": "UU7CEWU2NP",
+      "property": "synthetic-2-3",
+      "block": 2,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "7VWHQGX110.pdf",
+      "source_id": "7VWHQGX110",
+      "property": "synthetic-2-3",
+      "block": 2,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "0WP2WXGLFE.pdf",
+      "source_id": "0WP2WXGLFE",
+      "property": "synthetic-3-0",
+      "block": 3,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "443F6AZUV3.pdf",
+      "source_id": "443F6AZUV3",
+      "property": "synthetic-3-0",
+      "block": 3,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "VZTANRN79T.pdf",
+      "source_id": "VZTANRN79T",
+      "property": "synthetic-3-0",
+      "block": 3,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "Q18YWUTZO9.pdf",
+      "source_id": "Q18YWUTZO9",
+      "property": "synthetic-3-1",
+      "block": 3,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "569X1OB6R0.pdf",
+      "source_id": "569X1OB6R0",
+      "property": "synthetic-3-1",
+      "block": 3,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "ZXNRE3NQ90.pdf",
+      "source_id": "ZXNRE3NQ90",
+      "property": "synthetic-3-1",
+      "block": 3,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "QKRZXMZ6B4.pdf",
+      "source_id": "QKRZXMZ6B4",
+      "property": "synthetic-3-2",
+      "block": 3,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "WPU6K2S55A.pdf",
+      "source_id": "WPU6K2S55A",
+      "property": "synthetic-3-2",
+      "block": 3,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "9AI0OY8XRH.pdf",
+      "source_id": "9AI0OY8XRH",
+      "property": "synthetic-3-2",
+      "block": 3,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "A53Y2VUAWQ.pdf",
+      "source_id": "A53Y2VUAWQ",
+      "property": "synthetic-3-3",
+      "block": 3,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "A6YKNLXUE5.pdf",
+      "source_id": "A6YKNLXUE5",
+      "property": "synthetic-3-3",
+      "block": 3,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "HFC46V8SLN.pdf",
+      "source_id": "HFC46V8SLN",
+      "property": "synthetic-3-3",
+      "block": 3,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "T0222NAILW.pdf",
+      "source_id": "T0222NAILW",
+      "property": "synthetic-4-0",
+      "block": 4,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "3M6RQZ2XSR.pdf",
+      "source_id": "3M6RQZ2XSR",
+      "property": "synthetic-4-0",
+      "block": 4,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "TYTTCK7QVT.pdf",
+      "source_id": "TYTTCK7QVT",
+      "property": "synthetic-4-0",
+      "block": 4,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "W5MQFEGME4.pdf",
+      "source_id": "W5MQFEGME4",
+      "property": "synthetic-4-1",
+      "block": 4,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "YA1WKWPAAM.pdf",
+      "source_id": "YA1WKWPAAM",
+      "property": "synthetic-4-1",
+      "block": 4,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "NXONN6RTF2.pdf",
+      "source_id": "NXONN6RTF2",
+      "property": "synthetic-4-1",
+      "block": 4,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "EYYH9ABKUG.pdf",
+      "source_id": "EYYH9ABKUG",
+      "property": "synthetic-4-2",
+      "block": 4,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "3HVY575X83.pdf",
+      "source_id": "3HVY575X83",
+      "property": "synthetic-4-2",
+      "block": 4,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "QPL8OBWYTY.pdf",
+      "source_id": "QPL8OBWYTY",
+      "property": "synthetic-4-2",
+      "block": 4,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "KYY491QYUZ.pdf",
+      "source_id": "KYY491QYUZ",
+      "property": "synthetic-4-3",
+      "block": 4,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "WOU0KR7DYK.pdf",
+      "source_id": "WOU0KR7DYK",
+      "property": "synthetic-4-3",
+      "block": 4,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "906LCLZHVK.pdf",
+      "source_id": "906LCLZHVK",
+      "property": "synthetic-4-3",
+      "block": 4,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "AD8F5QDXZH.pdf",
+      "source_id": "AD8F5QDXZH",
+      "property": "synthetic-5-0",
+      "block": 5,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "9FNR1OCSDA.pdf",
+      "source_id": "9FNR1OCSDA",
+      "property": "synthetic-5-0",
+      "block": 5,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "4F5G9FTWX6.pdf",
+      "source_id": "4F5G9FTWX6",
+      "property": "synthetic-5-0",
+      "block": 5,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "91EYKUQL6K.pdf",
+      "source_id": "91EYKUQL6K",
+      "property": "synthetic-5-1",
+      "block": 5,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "GR18RDGSG3.pdf",
+      "source_id": "GR18RDGSG3",
+      "property": "synthetic-5-1",
+      "block": 5,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "SK8Q247MXV.pdf",
+      "source_id": "SK8Q247MXV",
+      "property": "synthetic-5-1",
+      "block": 5,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "9P2WMY97KG.pdf",
+      "source_id": "9P2WMY97KG",
+      "property": "synthetic-5-2",
+      "block": 5,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "L8LZIZC7K9.pdf",
+      "source_id": "L8LZIZC7K9",
+      "property": "synthetic-5-2",
+      "block": 5,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "A2YST1DVYL.pdf",
+      "source_id": "A2YST1DVYL",
+      "property": "synthetic-5-2",
+      "block": 5,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "C4U753G6SH.pdf",
+      "source_id": "C4U753G6SH",
+      "property": "synthetic-5-3",
+      "block": 5,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "6M17H1ITPP.pdf",
+      "source_id": "6M17H1ITPP",
+      "property": "synthetic-5-3",
+      "block": 5,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "X9R15THHFD.pdf",
+      "source_id": "X9R15THHFD",
+      "property": "synthetic-5-3",
+      "block": 5,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "400LYZ0THC.pdf",
+      "source_id": "400LYZ0THC",
+      "property": "synthetic-6-0",
+      "block": 6,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "EEJRUS1BSO.pdf",
+      "source_id": "EEJRUS1BSO",
+      "property": "synthetic-6-0",
+      "block": 6,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "F8I01RGJS2.pdf",
+      "source_id": "F8I01RGJS2",
+      "property": "synthetic-6-0",
+      "block": 6,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "4FU0KYWPC2.pdf",
+      "source_id": "4FU0KYWPC2",
+      "property": "synthetic-6-1",
+      "block": 6,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "UF4W55F5GH.pdf",
+      "source_id": "UF4W55F5GH",
+      "property": "synthetic-6-1",
+      "block": 6,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "AODX25AN71.pdf",
+      "source_id": "AODX25AN71",
+      "property": "synthetic-6-1",
+      "block": 6,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "E4GIFIPH1Q.pdf",
+      "source_id": "E4GIFIPH1Q",
+      "property": "synthetic-6-2",
+      "block": 6,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "F66SL04E8U.pdf",
+      "source_id": "F66SL04E8U",
+      "property": "synthetic-6-2",
+      "block": 6,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "END854B23Q.pdf",
+      "source_id": "END854B23Q",
+      "property": "synthetic-6-2",
+      "block": 6,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "2JAUEVRLDS.pdf",
+      "source_id": "2JAUEVRLDS",
+      "property": "synthetic-6-3",
+      "block": 6,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "NB903MP1N2.pdf",
+      "source_id": "NB903MP1N2",
+      "property": "synthetic-6-3",
+      "block": 6,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "A8HDSQWEJ0.pdf",
+      "source_id": "A8HDSQWEJ0",
+      "property": "synthetic-6-3",
+      "block": 6,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "GNUQ2BOZZS.pdf",
+      "source_id": "GNUQ2BOZZS",
+      "property": "synthetic-7-0",
+      "block": 7,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "XEDGSUS3EK.pdf",
+      "source_id": "XEDGSUS3EK",
+      "property": "synthetic-7-0",
+      "block": 7,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "YGLDE9VUHJ.pdf",
+      "source_id": "YGLDE9VUHJ",
+      "property": "synthetic-7-0",
+      "block": 7,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "HF2P36HOSZ.pdf",
+      "source_id": "HF2P36HOSZ",
+      "property": "synthetic-7-1",
+      "block": 7,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "T9WS97FPF7.pdf",
+      "source_id": "T9WS97FPF7",
+      "property": "synthetic-7-1",
+      "block": 7,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "GK8ZPODLRX.pdf",
+      "source_id": "GK8ZPODLRX",
+      "property": "synthetic-7-1",
+      "block": 7,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "TT1CWIZDR0.pdf",
+      "source_id": "TT1CWIZDR0",
+      "property": "synthetic-7-2",
+      "block": 7,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "9PDWISSHD1.pdf",
+      "source_id": "9PDWISSHD1",
+      "property": "synthetic-7-2",
+      "block": 7,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "S241DEGKSU.pdf",
+      "source_id": "S241DEGKSU",
+      "property": "synthetic-7-2",
+      "block": 7,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "ONA0N5I7AZ.pdf",
+      "source_id": "ONA0N5I7AZ",
+      "property": "synthetic-7-3",
+      "block": 7,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "TDR7B0F2YC.pdf",
+      "source_id": "TDR7B0F2YC",
+      "property": "synthetic-7-3",
+      "block": 7,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "N4EW61Z8NA.pdf",
+      "source_id": "N4EW61Z8NA",
+      "property": "synthetic-7-3",
+      "block": 7,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "SD6OCW1FXW.pdf",
+      "source_id": "SD6OCW1FXW",
+      "property": "synthetic-8-0",
+      "block": 8,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "OZLTQRG218.pdf",
+      "source_id": "OZLTQRG218",
+      "property": "synthetic-8-0",
+      "block": 8,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "V9SUZ7WM2U.pdf",
+      "source_id": "V9SUZ7WM2U",
+      "property": "synthetic-8-0",
+      "block": 8,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "OTE0DTVAL2.pdf",
+      "source_id": "OTE0DTVAL2",
+      "property": "synthetic-8-1",
+      "block": 8,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "0CZ36XTTIB.pdf",
+      "source_id": "0CZ36XTTIB",
+      "property": "synthetic-8-1",
+      "block": 8,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "DIOVRJDPV0.pdf",
+      "source_id": "DIOVRJDPV0",
+      "property": "synthetic-8-1",
+      "block": 8,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "PPRKF61HBA.pdf",
+      "source_id": "PPRKF61HBA",
+      "property": "synthetic-8-2",
+      "block": 8,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "HU6UODXTRT.pdf",
+      "source_id": "HU6UODXTRT",
+      "property": "synthetic-8-2",
+      "block": 8,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "GOQLNLLCFN.pdf",
+      "source_id": "GOQLNLLCFN",
+      "property": "synthetic-8-2",
+      "block": 8,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "D5L0MHF8V6.pdf",
+      "source_id": "D5L0MHF8V6",
+      "property": "synthetic-8-3",
+      "block": 8,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "0CVADZ514A.pdf",
+      "source_id": "0CVADZ514A",
+      "property": "synthetic-8-3",
+      "block": 8,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "CS2GK3YA10.pdf",
+      "source_id": "CS2GK3YA10",
+      "property": "synthetic-8-3",
+      "block": 8,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "HZXG2QP5DS.pdf",
+      "source_id": "HZXG2QP5DS",
+      "property": "synthetic-9-0",
+      "block": 9,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "EUJRMYRND6.pdf",
+      "source_id": "EUJRMYRND6",
+      "property": "synthetic-9-0",
+      "block": 9,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "8B0L5X6MUE.pdf",
+      "source_id": "8B0L5X6MUE",
+      "property": "synthetic-9-0",
+      "block": 9,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "P4QVLV8LZ9.pdf",
+      "source_id": "P4QVLV8LZ9",
+      "property": "synthetic-9-1",
+      "block": 9,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "JBV0YPA68G.pdf",
+      "source_id": "JBV0YPA68G",
+      "property": "synthetic-9-1",
+      "block": 9,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "GN4ZPHIWXS.pdf",
+      "source_id": "GN4ZPHIWXS",
+      "property": "synthetic-9-1",
+      "block": 9,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "OFWFVNV9I6.pdf",
+      "source_id": "OFWFVNV9I6",
+      "property": "synthetic-9-2",
+      "block": 9,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "4XL2C9G8BB.pdf",
+      "source_id": "4XL2C9G8BB",
+      "property": "synthetic-9-2",
+      "block": 9,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "YUH4YOMCEQ.pdf",
+      "source_id": "YUH4YOMCEQ",
+      "property": "synthetic-9-2",
+      "block": 9,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "2CQSYP9AKH.pdf",
+      "source_id": "2CQSYP9AKH",
+      "property": "synthetic-9-3",
+      "block": 9,
+      "split": "test",
+      "layout": "registry"
+    },
+    {
+      "file": "O9LPK71OV9.pdf",
+      "source_id": "O9LPK71OV9",
+      "property": "synthetic-9-3",
+      "block": 9,
+      "split": "test",
+      "layout": "assessment"
+    },
+    {
+      "file": "VQLHOPG03I.pdf",
+      "source_id": "VQLHOPG03I",
+      "property": "synthetic-9-3",
+      "block": 9,
+      "split": "test",
+      "layout": "annexure"
+    },
+    {
+      "file": "OE0MN2Q2T7.pdf",
+      "source_id": "OE0MN2Q2T7",
+      "property": "synthetic-10-0",
+      "block": 10,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "L7QUYTK7CK.pdf",
+      "source_id": "L7QUYTK7CK",
+      "property": "synthetic-10-0",
+      "block": 10,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "V8H0AESN1R.pdf",
+      "source_id": "V8H0AESN1R",
+      "property": "synthetic-10-0",
+      "block": 10,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "J32QLWW8F2.pdf",
+      "source_id": "J32QLWW8F2",
+      "property": "synthetic-10-1",
+      "block": 10,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "QCSM71WXVG.pdf",
+      "source_id": "QCSM71WXVG",
+      "property": "synthetic-10-1",
+      "block": 10,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "80FBZSVGSB.pdf",
+      "source_id": "80FBZSVGSB",
+      "property": "synthetic-10-1",
+      "block": 10,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "4V9G75ORQY.pdf",
+      "source_id": "4V9G75ORQY",
+      "property": "synthetic-10-2",
+      "block": 10,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "3O3R1Z6DOS.pdf",
+      "source_id": "3O3R1Z6DOS",
+      "property": "synthetic-10-2",
+      "block": 10,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "WP14VWZQV7.pdf",
+      "source_id": "WP14VWZQV7",
+      "property": "synthetic-10-2",
+      "block": 10,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "CGC7P72BLG.pdf",
+      "source_id": "CGC7P72BLG",
+      "property": "synthetic-10-3",
+      "block": 10,
+      "split": "validation",
+      "layout": "assessment"
+    },
+    {
+      "file": "W8A9VWGHMO.pdf",
+      "source_id": "W8A9VWGHMO",
+      "property": "synthetic-10-3",
+      "block": 10,
+      "split": "validation",
+      "layout": "annexure"
+    },
+    {
+      "file": "ROKRG0G0O2.pdf",
+      "source_id": "ROKRG0G0O2",
+      "property": "synthetic-10-3",
+      "block": 10,
+      "split": "validation",
+      "layout": "registry"
+    },
+    {
+      "file": "44HS9EFMM2.pdf",
+      "source_id": "44HS9EFMM2",
+      "property": "synthetic-11-0",
+      "block": 11,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "4BLHZ5F9TF.pdf",
+      "source_id": "4BLHZ5F9TF",
+      "property": "synthetic-11-0",
+      "block": 11,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "XRO5WCQI8T.pdf",
+      "source_id": "XRO5WCQI8T",
+      "property": "synthetic-11-0",
+      "block": 11,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "CSY0ONWXDS.pdf",
+      "source_id": "CSY0ONWXDS",
+      "property": "synthetic-11-1",
+      "block": 11,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "28404MS5PA.pdf",
+      "source_id": "28404MS5PA",
+      "property": "synthetic-11-1",
+      "block": 11,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "WJA9V6KUJN.pdf",
+      "source_id": "WJA9V6KUJN",
+      "property": "synthetic-11-1",
+      "block": 11,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "QCW3RR4NY9.pdf",
+      "source_id": "QCW3RR4NY9",
+      "property": "synthetic-11-2",
+      "block": 11,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "DH6636Q1ZS.pdf",
+      "source_id": "DH6636Q1ZS",
+      "property": "synthetic-11-2",
+      "block": 11,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "5I1P8C1GRO.pdf",
+      "source_id": "5I1P8C1GRO",
+      "property": "synthetic-11-2",
+      "block": 11,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "9A77Z4T96C.pdf",
+      "source_id": "9A77Z4T96C",
+      "property": "synthetic-11-3",
+      "block": 11,
+      "split": "train",
+      "layout": "annexure"
+    },
+    {
+      "file": "GM40643EXQ.pdf",
+      "source_id": "GM40643EXQ",
+      "property": "synthetic-11-3",
+      "block": 11,
+      "split": "train",
+      "layout": "registry"
+    },
+    {
+      "file": "2M32EJDMLJ.pdf",
+      "source_id": "2M32EJDMLJ",
+      "property": "synthetic-11-3",
+      "block": 11,
+      "split": "train",
+      "layout": "assessment"
+    },
+    {
+      "file": "G8R8YX9Y7I.pdf",
+      "source_id": "G8R8YX9Y7I",
+      "property": "stress-100-0",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "P96RRA4HTS.pdf",
+      "source_id": "P96RRA4HTS",
+      "property": "stress-100-0",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "FGCNGHW3Q8.pdf",
+      "source_id": "FGCNGHW3Q8",
+      "property": "stress-100-0",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "ZW2VAAFUZR.pdf",
+      "source_id": "ZW2VAAFUZR",
+      "property": "stress-100-1",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "9A9B25T6WV.pdf",
+      "source_id": "9A9B25T6WV",
+      "property": "stress-100-1",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "8MTJ97LPFH.pdf",
+      "source_id": "8MTJ97LPFH",
+      "property": "stress-100-1",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "ZLEWP7389B.pdf",
+      "source_id": "ZLEWP7389B",
+      "property": "stress-100-2",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "L9U19UG859.pdf",
+      "source_id": "L9U19UG859",
+      "property": "stress-100-2",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "EJ0JMAT2VU.pdf",
+      "source_id": "EJ0JMAT2VU",
+      "property": "stress-100-2",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "B1BHLWL06K.pdf",
+      "source_id": "B1BHLWL06K",
+      "property": "stress-100-3",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "OEX774J65V.pdf",
+      "source_id": "OEX774J65V",
+      "property": "stress-100-3",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "XK87XZHXCJ.pdf",
+      "source_id": "XK87XZHXCJ",
+      "property": "stress-100-3",
+      "block": 100,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "UDMOJJRMWR.pdf",
+      "source_id": "UDMOJJRMWR",
+      "property": "stress-101-0",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "EFB34Q3ISR.pdf",
+      "source_id": "EFB34Q3ISR",
+      "property": "stress-101-0",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "URNJYP8FSS.pdf",
+      "source_id": "URNJYP8FSS",
+      "property": "stress-101-0",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "EO3EZYNR0Q.pdf",
+      "source_id": "EO3EZYNR0Q",
+      "property": "stress-101-1",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "BI0AMJXXLE.pdf",
+      "source_id": "BI0AMJXXLE",
+      "property": "stress-101-1",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "YX8ZNRPCBB.pdf",
+      "source_id": "YX8ZNRPCBB",
+      "property": "stress-101-1",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "UVFYK7A4RV.pdf",
+      "source_id": "UVFYK7A4RV",
+      "property": "stress-101-2",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "XY520D7BGB.pdf",
+      "source_id": "XY520D7BGB",
+      "property": "stress-101-2",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "S6IURUFGFC.pdf",
+      "source_id": "S6IURUFGFC",
+      "property": "stress-101-2",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "7IZ6XO04OE.pdf",
+      "source_id": "7IZ6XO04OE",
+      "property": "stress-101-3",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "GNKQFY93G1.pdf",
+      "source_id": "GNKQFY93G1",
+      "property": "stress-101-3",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "T4GX7OXQYS.pdf",
+      "source_id": "T4GX7OXQYS",
+      "property": "stress-101-3",
+      "block": 101,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "DVRY2UDR8B.pdf",
+      "source_id": "DVRY2UDR8B",
+      "property": "stress-102-0",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "GCWKSI767U.pdf",
+      "source_id": "GCWKSI767U",
+      "property": "stress-102-0",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "NDCCCRFIYO.pdf",
+      "source_id": "NDCCCRFIYO",
+      "property": "stress-102-0",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "1XXBRGLU9E.pdf",
+      "source_id": "1XXBRGLU9E",
+      "property": "stress-102-1",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "A3GFDWDSHV.pdf",
+      "source_id": "A3GFDWDSHV",
+      "property": "stress-102-1",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "80TWA5V25S.pdf",
+      "source_id": "80TWA5V25S",
+      "property": "stress-102-1",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "L0X77DNEUS.pdf",
+      "source_id": "L0X77DNEUS",
+      "property": "stress-102-2",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "7QSJH809BK.pdf",
+      "source_id": "7QSJH809BK",
+      "property": "stress-102-2",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "520BDFN6I0.pdf",
+      "source_id": "520BDFN6I0",
+      "property": "stress-102-2",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "I8KXPUBIHC.pdf",
+      "source_id": "I8KXPUBIHC",
+      "property": "stress-102-3",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "SFH4FG87PF.pdf",
+      "source_id": "SFH4FG87PF",
+      "property": "stress-102-3",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    },
+    {
+      "file": "SJ7QBRDEBM.pdf",
+      "source_id": "SJ7QBRDEBM",
+      "property": "stress-102-3",
+      "block": 102,
+      "split": "test",
+      "layout": "unseen register"
+    }
+  ]
+}

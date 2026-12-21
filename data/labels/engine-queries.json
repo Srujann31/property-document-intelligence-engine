@@ -1,0 +1,730 @@
+[
+  {
+    "query": "Show properties near Ibis Road",
+    "kind": "street",
+    "relevant": [
+      {
+        "file": "b47fdb91260bbf.pdf",
+        "page": 2
+      },
+      {
+        "file": "03581d31a551a2.pdf",
+        "page": 1
+      },
+      {
+        "file": "6ee7c9a05fb73a.pdf",
+        "page": 1
+      },
+      {
+        "file": "4839c17126f782.pdf",
+        "page": 1
+      },
+      {
+        "file": "d10a6655930898.pdf",
+        "page": 1
+      },
+      {
+        "file": "34f821d42cca1d.pdf",
+        "page": 1
+      },
+      {
+        "file": "136a0f75a6fb73.pdf",
+        "page": 1
+      },
+      {
+        "file": "afa6bb254a8e9d.pdf",
+        "page": 2
+      },
+      {
+        "file": "b5df89491ad9f8.pdf",
+        "page": 1
+      },
+      {
+        "file": "0f1aab0af8f2fa.pdf",
+        "page": 1
+      },
+      {
+        "file": "b69dff4970a8d1.pdf",
+        "page": 2
+      },
+      {
+        "file": "60b0fb0bf95dd5.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find documents mentioning survey number 19/2",
+    "kind": "identifier",
+    "relevant": [
+      {
+        "file": "b47fdb91260bbf.pdf",
+        "page": 2
+      },
+      {
+        "file": "03581d31a551a2.pdf",
+        "page": 1
+      },
+      {
+        "file": "6ee7c9a05fb73a.pdf",
+        "page": 1
+      },
+      {
+        "file": "d10a6655930898.pdf",
+        "page": 1
+      },
+      {
+        "file": "34f821d42cca1d.pdf",
+        "page": 1
+      },
+      {
+        "file": "136a0f75a6fb73.pdf",
+        "page": 1
+      },
+      {
+        "file": "afa6bb254a8e9d.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "Show properties near Saffron Road",
+    "kind": "street",
+    "relevant": [
+      {
+        "file": "7797e19c85f73e.pdf",
+        "page": 1
+      },
+      {
+        "file": "ce18cf724750b4.pdf",
+        "page": 1
+      },
+      {
+        "file": "5a8c19129568fc.pdf",
+        "page": 1
+      },
+      {
+        "file": "eb75b0c0e2549a.pdf",
+        "page": 2
+      },
+      {
+        "file": "2899a785786855.pdf",
+        "page": 1
+      },
+      {
+        "file": "da35cc1bdd31fa.pdf",
+        "page": 1
+      },
+      {
+        "file": "61f469dc4491f0.pdf",
+        "page": 2
+      },
+      {
+        "file": "b061f396527eb2.pdf",
+        "page": 1
+      },
+      {
+        "file": "5e667f70b13ddc.pdf",
+        "page": 1
+      },
+      {
+        "file": "a5663ace74f5e7.pdf",
+        "page": 2
+      },
+      {
+        "file": "b42723c2b6af2e.pdf",
+        "page": 1
+      },
+      {
+        "file": "7e145b2af9d68e.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find documents mentioning survey number 20/2",
+    "kind": "identifier",
+    "relevant": [
+      {
+        "file": "7797e19c85f73e.pdf",
+        "page": 1
+      },
+      {
+        "file": "ce18cf724750b4.pdf",
+        "page": 1
+      },
+      {
+        "file": "5a8c19129568fc.pdf",
+        "page": 1
+      },
+      {
+        "file": "eb75b0c0e2549a.pdf",
+        "page": 2
+      },
+      {
+        "file": "da35cc1bdd31fa.pdf",
+        "page": 1
+      },
+      {
+        "file": "61f469dc4491f0.pdf",
+        "page": 2
+      },
+      {
+        "file": "b061f396527eb2.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Show properties near Pine Road",
+    "kind": "street",
+    "relevant": [
+      {
+        "file": "0c4466bcc1b765.pdf",
+        "page": 1
+      },
+      {
+        "file": "79fbaaf969f823.pdf",
+        "page": 2
+      },
+      {
+        "file": "1d122b783a099f.pdf",
+        "page": 1
+      },
+      {
+        "file": "b264b8a7b40c5a.pdf",
+        "page": 1
+      },
+      {
+        "file": "d0068ecec94b44.pdf",
+        "page": 2
+      },
+      {
+        "file": "8ca494607c2350.pdf",
+        "page": 1
+      },
+      {
+        "file": "fc94fcced8d95a.pdf",
+        "page": 1
+      },
+      {
+        "file": "a839a610e8299b.pdf",
+        "page": 1
+      },
+      {
+        "file": "bbb5f5d2727bec.pdf",
+        "page": 1
+      },
+      {
+        "file": "daa3ac8ed8af6c.pdf",
+        "page": 1
+      },
+      {
+        "file": "b1b6b7ad03dba9.pdf",
+        "page": 1
+      },
+      {
+        "file": "b9868e4ba1cf60.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "Find documents mentioning survey number 22/2",
+    "kind": "identifier",
+    "relevant": [
+      {
+        "file": "0c4466bcc1b765.pdf",
+        "page": 1
+      },
+      {
+        "file": "79fbaaf969f823.pdf",
+        "page": 2
+      },
+      {
+        "file": "1d122b783a099f.pdf",
+        "page": 1
+      },
+      {
+        "file": "b264b8a7b40c5a.pdf",
+        "page": 1
+      },
+      {
+        "file": "d0068ecec94b44.pdf",
+        "page": 2
+      },
+      {
+        "file": "8ca494607c2350.pdf",
+        "page": 1
+      },
+      {
+        "file": "fc94fcced8d95a.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Show properties near Teak Road",
+    "kind": "street",
+    "relevant": [
+      {
+        "file": "9f056715399df3.pdf",
+        "page": 1
+      },
+      {
+        "file": "8adfc2aa874347.pdf",
+        "page": 2
+      },
+      {
+        "file": "fc0ce1a38c691e.pdf",
+        "page": 1
+      },
+      {
+        "file": "c273ed9170146c.pdf",
+        "page": 1
+      },
+      {
+        "file": "802721e4908ca7.pdf",
+        "page": 2
+      },
+      {
+        "file": "3b583d2582cee0.pdf",
+        "page": 1
+      },
+      {
+        "file": "b30d5f38d85861.pdf",
+        "page": 1
+      },
+      {
+        "file": "db0c9f20e8910a.pdf",
+        "page": 1
+      },
+      {
+        "file": "d9ef9db9fd88e9.pdf",
+        "page": 1
+      },
+      {
+        "file": "1531712054db82.pdf",
+        "page": 1
+      },
+      {
+        "file": "3de4fff795ef8f.pdf",
+        "page": 1
+      },
+      {
+        "file": "4131aaae9eb984.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "Find documents mentioning survey number 30/2",
+    "kind": "identifier",
+    "relevant": [
+      {
+        "file": "9f056715399df3.pdf",
+        "page": 1
+      },
+      {
+        "file": "8adfc2aa874347.pdf",
+        "page": 2
+      },
+      {
+        "file": "fc0ce1a38c691e.pdf",
+        "page": 1
+      },
+      {
+        "file": "3b583d2582cee0.pdf",
+        "page": 1
+      },
+      {
+        "file": "b30d5f38d85861.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find documents associated with Shalini Nair",
+    "kind": "person",
+    "relevant": [
+      {
+        "file": "0c4466bcc1b765.pdf",
+        "page": 1
+      },
+      {
+        "file": "79fbaaf969f823.pdf",
+        "page": 2
+      },
+      {
+        "file": "1d122b783a099f.pdf",
+        "page": 1
+      },
+      {
+        "file": "d0068ecec94b44.pdf",
+        "page": 2
+      },
+      {
+        "file": "8ca494607c2350.pdf",
+        "page": 1
+      },
+      {
+        "file": "fc94fcced8d95a.pdf",
+        "page": 1
+      },
+      {
+        "file": "a839a610e8299b.pdf",
+        "page": 1
+      },
+      {
+        "file": "9f056715399df3.pdf",
+        "page": 1
+      },
+      {
+        "file": "8adfc2aa874347.pdf",
+        "page": 2
+      },
+      {
+        "file": "fc0ce1a38c691e.pdf",
+        "page": 1
+      },
+      {
+        "file": "802721e4908ca7.pdf",
+        "page": 2
+      },
+      {
+        "file": "3b583d2582cee0.pdf",
+        "page": 1
+      },
+      {
+        "file": "db0c9f20e8910a.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find documents associated with Sia Das",
+    "kind": "person",
+    "relevant": [
+      {
+        "file": "bbb5f5d2727bec.pdf",
+        "page": 1
+      },
+      {
+        "file": "daa3ac8ed8af6c.pdf",
+        "page": 1
+      },
+      {
+        "file": "b9868e4ba1cf60.pdf",
+        "page": 2
+      },
+      {
+        "file": "d9ef9db9fd88e9.pdf",
+        "page": 1
+      },
+      {
+        "file": "1531712054db82.pdf",
+        "page": 1
+      },
+      {
+        "file": "4131aaae9eb984.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "Find documents associated with Dev Roy",
+    "kind": "person",
+    "relevant": [
+      {
+        "file": "b264b8a7b40c5a.pdf",
+        "page": 1
+      },
+      {
+        "file": "c273ed9170146c.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find documents associated with Mira Dev",
+    "kind": "person",
+    "relevant": [
+      {
+        "file": "b47fdb91260bbf.pdf",
+        "page": 2
+      },
+      {
+        "file": "03581d31a551a2.pdf",
+        "page": 1
+      },
+      {
+        "file": "6ee7c9a05fb73a.pdf",
+        "page": 1
+      },
+      {
+        "file": "4839c17126f782.pdf",
+        "page": 1
+      },
+      {
+        "file": "d10a6655930898.pdf",
+        "page": 1
+      },
+      {
+        "file": "34f821d42cca1d.pdf",
+        "page": 1
+      },
+      {
+        "file": "afa6bb254a8e9d.pdf",
+        "page": 2
+      }
+    ]
+  },
+  {
+    "query": "Find evidence of conflicting property ownership details",
+    "kind": "conflict",
+    "relevant": [
+      {
+        "file": "7e145b2af9d68e.pdf",
+        "page": 1
+      },
+      {
+        "file": "b264b8a7b40c5a.pdf",
+        "page": 1
+      },
+      {
+        "file": "c273ed9170146c.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Two parcel reference numbers recorded for one entry",
+    "kind": "conflict",
+    "relevant": [
+      {
+        "file": "b9868e4ba1cf60.pdf",
+        "page": 2
+      },
+      {
+        "file": "db0c9f20e8910a.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Evidence of a property transaction",
+    "kind": "document type paraphrase",
+    "relevant": [
+      {
+        "file": "b47fdb91260bbf.pdf",
+        "page": 2
+      },
+      {
+        "file": "d10a6655930898.pdf",
+        "page": 1
+      },
+      {
+        "file": "b5df89491ad9f8.pdf",
+        "page": 1
+      },
+      {
+        "file": "7797e19c85f73e.pdf",
+        "page": 1
+      },
+      {
+        "file": "2899a785786855.pdf",
+        "page": 1
+      },
+      {
+        "file": "5e667f70b13ddc.pdf",
+        "page": 1
+      },
+      {
+        "file": "0c4466bcc1b765.pdf",
+        "page": 1
+      },
+      {
+        "file": "d0068ecec94b44.pdf",
+        "page": 2
+      },
+      {
+        "file": "bbb5f5d2727bec.pdf",
+        "page": 1
+      },
+      {
+        "file": "9f056715399df3.pdf",
+        "page": 1
+      },
+      {
+        "file": "802721e4908ca7.pdf",
+        "page": 2
+      },
+      {
+        "file": "d9ef9db9fd88e9.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find the municipal assessment for a parcel",
+    "kind": "document type paraphrase",
+    "relevant": [
+      {
+        "file": "03581d31a551a2.pdf",
+        "page": 1
+      },
+      {
+        "file": "34f821d42cca1d.pdf",
+        "page": 1
+      },
+      {
+        "file": "0f1aab0af8f2fa.pdf",
+        "page": 1
+      },
+      {
+        "file": "ce18cf724750b4.pdf",
+        "page": 1
+      },
+      {
+        "file": "da35cc1bdd31fa.pdf",
+        "page": 1
+      },
+      {
+        "file": "a5663ace74f5e7.pdf",
+        "page": 2
+      },
+      {
+        "file": "79fbaaf969f823.pdf",
+        "page": 2
+      },
+      {
+        "file": "8ca494607c2350.pdf",
+        "page": 1
+      },
+      {
+        "file": "daa3ac8ed8af6c.pdf",
+        "page": 1
+      },
+      {
+        "file": "8adfc2aa874347.pdf",
+        "page": 2
+      },
+      {
+        "file": "3b583d2582cee0.pdf",
+        "page": 1
+      },
+      {
+        "file": "1531712054db82.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find the parcel subdivision and cadastral plan",
+    "kind": "document type paraphrase",
+    "relevant": [
+      {
+        "file": "6ee7c9a05fb73a.pdf",
+        "page": 1
+      },
+      {
+        "file": "136a0f75a6fb73.pdf",
+        "page": 1
+      },
+      {
+        "file": "b69dff4970a8d1.pdf",
+        "page": 2
+      },
+      {
+        "file": "5a8c19129568fc.pdf",
+        "page": 1
+      },
+      {
+        "file": "61f469dc4491f0.pdf",
+        "page": 2
+      },
+      {
+        "file": "b42723c2b6af2e.pdf",
+        "page": 1
+      },
+      {
+        "file": "1d122b783a099f.pdf",
+        "page": 1
+      },
+      {
+        "file": "fc94fcced8d95a.pdf",
+        "page": 1
+      },
+      {
+        "file": "b1b6b7ad03dba9.pdf",
+        "page": 1
+      },
+      {
+        "file": "fc0ce1a38c691e.pdf",
+        "page": 1
+      },
+      {
+        "file": "b30d5f38d85861.pdf",
+        "page": 1
+      },
+      {
+        "file": "3de4fff795ef8f.pdf",
+        "page": 1
+      }
+    ]
+  },
+  {
+    "query": "Find a recorded charge or release",
+    "kind": "document type paraphrase",
+    "relevant": [
+      {
+        "file": "4839c17126f782.pdf",
+        "page": 1
+      },
+      {
+        "file": "afa6bb254a8e9d.pdf",
+        "page": 2
+      },
+      {
+        "file": "60b0fb0bf95dd5.pdf",
+        "page": 1
+      },
+      {
+        "file": "eb75b0c0e2549a.pdf",
+        "page": 2
+      },
+      {
+        "file": "b061f396527eb2.pdf",
+        "page": 1
+      },
+      {
+        "file": "7e145b2af9d68e.pdf",
+        "page": 1
+      },
+      {
+        "file": "b264b8a7b40c5a.pdf",
+        "page": 1
+      },
+      {
+        "file": "a839a610e8299b.pdf",
+        "page": 1
+      },
+      {
+        "file": "b9868e4ba1cf60.pdf",
+        "page": 2
+      },
+      {
+        "file": "c273ed9170146c.pdf",
+        "page": 1
+      },
+      {
+        "file": "db0c9f20e8910a.pdf",
+        "page": 1
+      },
+      {
+        "file": "4131aaae9eb984.pdf",
+        "page": 2
+      }
+    ]
+  }
+]

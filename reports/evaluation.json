@@ -1,0 +1,3017 @@
+{
+  "ocr_version": "Tesseract 5.5.0 (bundled with MuPDF 1.26.11 / PyMuPDF 1.26.6)",
+  "extractor": "Label and wrapped-value rules (intelligence/extraction.py)",
+  "inventory": {
+    "train": {
+      "properties": 28,
+      "sources": 84,
+      "renderings": 84,
+      "layouts": {
+        "assessment": 28,
+        "annexure": 28,
+        "registry": 28
+      },
+      "pages": {
+        "ocr": 56,
+        "embedded": 56
+      },
+      "positive_pairs": 84,
+      "hard_negative_pairs": 378
+    },
+    "validation": {
+      "properties": 8,
+      "sources": 24,
+      "renderings": 24,
+      "layouts": {
+        "registry": 8,
+        "assessment": 8,
+        "annexure": 8
+      },
+      "pages": {
+        "embedded": 16,
+        "ocr": 16
+      },
+      "positive_pairs": 24,
+      "hard_negative_pairs": 108
+    },
+    "test": {
+      "properties": 12,
+      "sources": 36,
+      "renderings": 36,
+      "layouts": {
+        "registry": 11,
+        "assessment": 10,
+        "unseen register": 6,
+        "annexure": 9
+      },
+      "pages": {
+        "embedded": 24,
+        "ocr": 24
+      },
+      "positive_pairs": 36,
+      "hard_negative_pairs": 162
+    },
+    "all": {
+      "properties": 48,
+      "sources": 144,
+      "renderings": 144,
+      "layouts": {
+        "registry": 47,
+        "assessment": 46,
+        "annexure": 45,
+        "unseen register": 6
+      },
+      "pages": {
+        "embedded": 96,
+        "ocr": 96
+      },
+      "positive_pairs": 144,
+      "hard_negative_pairs": 648
+    },
+    "stress": {
+      "properties": 12,
+      "sources": 36,
+      "renderings": 36,
+      "layouts": {
+        "unseen register": 36
+      },
+      "pages": {
+        "embedded": 24,
+        "ocr": 24
+      },
+      "positive_pairs": 36,
+      "hard_negative_pairs": 162
+    }
+  },
+  "model": {
+    "id": "logistic-property-v1",
+    "intercept": -4.487436966539989,
+    "weights": {
+      "id_similarity": -0.09939540687150449,
+      "id_exact": 3.2233208274044087,
+      "address_similarity": 0.296812461402279,
+      "plot_exact": 5.2115391609810215,
+      "pin_exact": -0.007896475793280563,
+      "missing_id": 0.7233508382734194,
+      "missing_plot": 1.4094734724646183,
+      "missing_address": 0.0,
+      "missing_pin": 0.0
+    },
+    "lower": 0.15,
+    "upper": 0.55
+  },
+  "extraction": {
+    "rules": {
+      "metrics": {
+        "buyer": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "purchaser": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "owner": {
+          "correct": 12,
+          "gold": 12,
+          "predicted": 12,
+          "raw_exact": 12,
+          "applicable_slots": 12,
+          "exact_slots": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "person": {
+          "correct": 12,
+          "gold": 12,
+          "predicted": 12,
+          "raw_exact": 12,
+          "applicable_slots": 12,
+          "exact_slots": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "property_id": {
+          "correct": 27,
+          "gold": 27,
+          "predicted": 27,
+          "raw_exact": 27,
+          "applicable_slots": 27,
+          "exact_slots": 27,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "plot": {
+          "correct": 33,
+          "gold": 33,
+          "predicted": 33,
+          "raw_exact": 29,
+          "applicable_slots": 33,
+          "exact_slots": 33,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "property_address": {
+          "correct": 36,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 36,
+          "applicable_slots": 36,
+          "exact_slots": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "party_address": {
+          "correct": 36,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 36,
+          "applicable_slots": 36,
+          "exact_slots": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "pin": {
+          "correct": 36,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 36,
+          "applicable_slots": 36,
+          "exact_slots": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "document_date": {
+          "correct": 36,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 36,
+          "applicable_slots": 36,
+          "exact_slots": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        }
+      },
+      "examples": {},
+      "pages": 48
+    },
+    "rules_unseen_layout": {
+      "metrics": {
+        "person": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "property_id": {
+          "correct": 3,
+          "gold": 3,
+          "predicted": 3,
+          "raw_exact": 3,
+          "applicable_slots": 3,
+          "exact_slots": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "plot": {
+          "correct": 5,
+          "gold": 5,
+          "predicted": 5,
+          "raw_exact": 5,
+          "applicable_slots": 5,
+          "exact_slots": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "property_address": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "party_address": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "pin": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "document_date": {
+          "correct": 6,
+          "gold": 6,
+          "predicted": 6,
+          "raw_exact": 6,
+          "applicable_slots": 6,
+          "exact_slots": 6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        }
+      },
+      "examples": {},
+      "pages": 9
+    },
+    "rules_stress": {
+      "metrics": {
+        "buyer": {
+          "correct": 12,
+          "gold": 12,
+          "predicted": 12,
+          "raw_exact": 12,
+          "applicable_slots": 12,
+          "exact_slots": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "owner": {
+          "correct": 12,
+          "gold": 12,
+          "predicted": 12,
+          "raw_exact": 12,
+          "applicable_slots": 12,
+          "exact_slots": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "person": {
+          "correct": 12,
+          "gold": 12,
+          "predicted": 12,
+          "raw_exact": 12,
+          "applicable_slots": 12,
+          "exact_slots": 12,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "property_id": {
+          "correct": 17,
+          "gold": 18,
+          "predicted": 17,
+          "raw_exact": 17,
+          "applicable_slots": 18,
+          "exact_slots": 17,
+          "precision": 1.0,
+          "recall": 0.9444444444444444,
+          "f1": 0.9714285714285714,
+          "exact_value_agreement": 0.9444444444444444
+        },
+        "plot": {
+          "correct": 12,
+          "gold": 36,
+          "predicted": 29,
+          "raw_exact": 12,
+          "applicable_slots": 36,
+          "exact_slots": 12,
+          "precision": 0.41379310344827586,
+          "recall": 0.3333333333333333,
+          "f1": 0.36923076923076925,
+          "exact_value_agreement": 0.3333333333333333
+        },
+        "property_address": {
+          "correct": 34,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 34,
+          "applicable_slots": 36,
+          "exact_slots": 34,
+          "precision": 0.9444444444444444,
+          "recall": 0.9444444444444444,
+          "f1": 0.9444444444444444,
+          "exact_value_agreement": 0.9444444444444444
+        },
+        "pin": {
+          "correct": 36,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 36,
+          "applicable_slots": 36,
+          "exact_slots": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        },
+        "document_date": {
+          "correct": 36,
+          "gold": 36,
+          "predicted": 36,
+          "raw_exact": 36,
+          "applicable_slots": 36,
+          "exact_slots": 36,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "exact_value_agreement": 1.0
+        }
+      },
+      "examples": {
+        "missed": [
+          {
+            "page": "data/corpus/P96RRA4HTS.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              "32/2"
+            ],
+            "expected": [
+              "32/2"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/9A9B25T6WV.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              "32/7"
+            ],
+            "expected": [
+              "32/7"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/BI0AMJXXLE.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              "33/7"
+            ],
+            "expected": [
+              "33/7"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/YX8ZNRPCBB.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              "33/7"
+            ],
+            "expected": [
+              "33/7"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/XY520D7BGB.pdf#page=1",
+            "field": "property_id",
+            "differences": [
+              "tl33/12"
+            ],
+            "expected": [
+              "TL-33/12"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/T4GX7OXQYS.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              "33/17"
+            ],
+            "expected": [
+              "33/17"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/A3GFDWDSHV.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              "34/7"
+            ],
+            "expected": [
+              "34/7"
+            ],
+            "observed": [],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/80TWA5V25S.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              "34/7"
+            ],
+            "expected": [
+              "34/7"
+            ],
+            "observed": [],
+            "method": "ocr"
+          }
+        ],
+        "incorrect": [
+          {
+            "page": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "32/2",
+                "229"
+              ]
+            ],
+            "expected": [
+              "32/2"
+            ],
+            "observed": [
+              "229"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/8MTJ97LPFH.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "32/7",
+                ""
+              ]
+            ],
+            "expected": [
+              "32/7"
+            ],
+            "observed": [
+              "@"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/L9U19UG859.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "32/12",
+                "mets"
+              ]
+            ],
+            "expected": [
+              "32/12"
+            ],
+            "observed": [
+              "Mets"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/EJ0JMAT2VU.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "32/12",
+                "be"
+              ]
+            ],
+            "expected": [
+              "32/12"
+            ],
+            "observed": [
+              "Be"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/OEX774J65V.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "32/17",
+                "2"
+              ]
+            ],
+            "expected": [
+              "32/17"
+            ],
+            "observed": [
+              "2\"?"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/XK87XZHXCJ.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "32/17",
+                "22"
+              ]
+            ],
+            "expected": [
+              "32/17"
+            ],
+            "observed": [
+              "22'?"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/EFB34Q3ISR.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "33/2",
+                "zea"
+              ]
+            ],
+            "expected": [
+              "33/2"
+            ],
+            "observed": [
+              "Zea"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/URNJYP8FSS.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "33/2",
+                "22"
+              ]
+            ],
+            "expected": [
+              "33/2"
+            ],
+            "observed": [
+              "22"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/BI0AMJXXLE.pdf#page=1",
+            "field": "property_address",
+            "differences": [
+              [
+                "4 briar road tara town",
+                "4 briar road"
+              ]
+            ],
+            "expected": [
+              "4 Briar Road, Tara Town"
+            ],
+            "observed": [
+              "4 Briar Road."
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/YX8ZNRPCBB.pdf#page=2",
+            "field": "property_address",
+            "differences": [
+              [
+                "4 briar road tara town",
+                "4 briar road"
+              ]
+            ],
+            "expected": [
+              "4 Briar Road, Tara Town"
+            ],
+            "observed": [
+              "4 Briar Road."
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/XY520D7BGB.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "33/12",
+                "bet"
+              ]
+            ],
+            "expected": [
+              "33/12"
+            ],
+            "observed": [
+              "Bet?"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/S6IURUFGFC.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "33/12",
+                "be"
+              ]
+            ],
+            "expected": [
+              "33/12"
+            ],
+            "observed": [
+              "Be"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/GNKQFY93G1.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "33/17",
+                "117"
+              ]
+            ],
+            "expected": [
+              "33/17"
+            ],
+            "observed": [
+              "1) 17"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/GCWKSI767U.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "34/2",
+                "mee"
+              ]
+            ],
+            "expected": [
+              "34/2"
+            ],
+            "observed": [
+              "Mee"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/NDCCCRFIYO.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "34/2",
+                "mm"
+              ]
+            ],
+            "expected": [
+              "34/2"
+            ],
+            "observed": [
+              "MM"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/7QSJH809BK.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "34/12",
+                "st"
+              ]
+            ],
+            "expected": [
+              "34/12"
+            ],
+            "observed": [
+              "ST?"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/520BDFN6I0.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "34/12",
+                "bete"
+              ]
+            ],
+            "expected": [
+              "34/12"
+            ],
+            "observed": [
+              "Bete"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/SFH4FG87PF.pdf#page=1",
+            "field": "plot",
+            "differences": [
+              [
+                "34/17",
+                "247"
+              ]
+            ],
+            "expected": [
+              "34/17"
+            ],
+            "observed": [
+              "247?"
+            ],
+            "method": "ocr"
+          },
+          {
+            "page": "data/corpus/SJ7QBRDEBM.pdf#page=2",
+            "field": "plot",
+            "differences": [
+              [
+                "34/17",
+                "4"
+              ]
+            ],
+            "expected": [
+              "34/17"
+            ],
+            "observed": [
+              "4?"
+            ],
+            "method": "ocr"
+          }
+        ]
+      },
+      "pages": 48
+    },
+    "model": {
+      "status": "Awaiting training",
+      "metrics": {}
+    }
+  },
+  "matching": {
+    "generator_reference": {
+      "baseline": {
+        "counts": {
+          "correct_links": 19,
+          "false_merges": 0,
+          "missed_links": 0,
+          "correct_rejections": 89,
+          "review_positive": 17,
+          "review_negative": 73
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 108,
+        "coverage": 0.5454545454545454,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/443F6AZUV3.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/443F6AZUV3.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/WPU6K2S55A.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "review_negative": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/A6YKNLXUE5.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/443F6AZUV3.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            }
+          ],
+          "review_positive": [
+            {
+              "left": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/569X1OB6R0.pdf#page=2",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/WPU6K2S55A.pdf#page=1",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            }
+          ]
+        }
+      },
+      "logistic": {
+        "counts": {
+          "correct_links": 30,
+          "false_merges": 0,
+          "missed_links": 6,
+          "correct_rejections": 162,
+          "review_positive": 0,
+          "review_negative": 0
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 198,
+        "coverage": 1.0,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/443F6AZUV3.pdf#page=1",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/443F6AZUV3.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "score": 0.013635483714321371,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": 0.013635483714321371,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": 0.0300270325183841,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "score": 0.013337320454722404,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "missed_links": [
+            {
+              "left": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/WPU6K2S55A.pdf#page=1",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/W5MQFEGME4.pdf#page=2",
+              "right": "data/corpus/NXONN6RTF2.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/YA1WKWPAAM.pdf#page=1",
+              "right": "data/corpus/NXONN6RTF2.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            }
+          ]
+        }
+      }
+    },
+    "rules_extraction": {
+      "baseline": {
+        "counts": {
+          "correct_links": 19,
+          "false_merges": 0,
+          "missed_links": 0,
+          "correct_rejections": 89,
+          "review_positive": 17,
+          "review_negative": 73
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 108,
+        "coverage": 0.5454545454545454,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/443F6AZUV3.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/443F6AZUV3.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/WPU6K2S55A.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "review_negative": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/A6YKNLXUE5.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/443F6AZUV3.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            }
+          ],
+          "review_positive": [
+            {
+              "left": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/569X1OB6R0.pdf#page=2",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/WPU6K2S55A.pdf#page=1",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            }
+          ]
+        }
+      },
+      "logistic": {
+        "counts": {
+          "correct_links": 30,
+          "false_merges": 0,
+          "missed_links": 6,
+          "correct_rejections": 162,
+          "review_positive": 0,
+          "review_negative": 0
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 198,
+        "coverage": 1.0,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/443F6AZUV3.pdf#page=1",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/443F6AZUV3.pdf#page=1",
+              "right": "data/corpus/VZTANRN79T.pdf#page=2",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/Q18YWUTZO9.pdf#page=1",
+              "score": 0.013635483714321371,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/569X1OB6R0.pdf#page=2",
+              "score": 0.013635483714321371,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/ZXNRE3NQ90.pdf#page=1",
+              "score": 0.0300270325183841,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/0WP2WXGLFE.pdf#page=1",
+              "right": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "score": 0.013337320454722404,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9545454545454546,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "missed_links": [
+            {
+              "left": "data/corpus/QKRZXMZ6B4.pdf#page=2",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/WPU6K2S55A.pdf#page=1",
+              "right": "data/corpus/9AI0OY8XRH.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/W5MQFEGME4.pdf#page=2",
+              "right": "data/corpus/NXONN6RTF2.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/YA1WKWPAAM.pdf#page=1",
+              "right": "data/corpus/NXONN6RTF2.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "matching_stress": {
+    "generator_reference": {
+      "baseline": {
+        "counts": {
+          "correct_links": 6,
+          "false_merges": 0,
+          "missed_links": 0,
+          "correct_rejections": 39,
+          "review_positive": 30,
+          "review_negative": 123
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 45,
+        "coverage": 0.22727272727272727,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "right": "data/corpus/L9U19UG859.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/UDMOJJRMWR.pdf#page=1",
+              "right": "data/corpus/EFB34Q3ISR.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/UVFYK7A4RV.pdf#page=1",
+              "right": "data/corpus/XY520D7BGB.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "review_positive": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/L9U19UG859.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/B1BHLWL06K.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.7692307692307693,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "review_negative": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/EJ0JMAT2VU.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/OEX774J65V.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            }
+          ]
+        }
+      },
+      "logistic": {
+        "counts": {
+          "correct_links": 36,
+          "false_merges": 0,
+          "missed_links": 0,
+          "correct_rejections": 162,
+          "review_positive": 0,
+          "review_negative": 0
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 198,
+        "coverage": 1.0,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "score": 0.9842794890488658,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": 0.8502252758178241,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": 0.8502252758178241,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": 0.8502252758178241,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 1,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "score": 0.013635483714321371,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": 0.0300270325183841,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": 0.0300270325183841,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "score": 0.013345041798412574,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ]
+        }
+      }
+    },
+    "rules_extraction": {
+      "baseline": {
+        "counts": {
+          "correct_links": 5,
+          "false_merges": 0,
+          "missed_links": 0,
+          "correct_rejections": 35,
+          "review_positive": 31,
+          "review_negative": 127
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 40,
+        "coverage": 0.20202020202020202,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "right": "data/corpus/L9U19UG859.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/UDMOJJRMWR.pdf#page=1",
+              "right": "data/corpus/EFB34Q3ISR.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            },
+            {
+              "left": "data/corpus/DVRY2UDR8B.pdf#page=1",
+              "right": "data/corpus/GCWKSI767U.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "review_positive": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/L9U19UG859.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/B1BHLWL06K.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.7692307692307693,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "review_negative": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/EJ0JMAT2VU.pdf#page=2",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/OEX774J65V.pdf#page=1",
+              "score": null,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "review"
+            }
+          ]
+        }
+      },
+      "logistic": {
+        "counts": {
+          "correct_links": 1,
+          "false_merges": 0,
+          "missed_links": 31,
+          "correct_rejections": 162,
+          "review_positive": 4,
+          "review_negative": 0
+        },
+        "pairs": 198,
+        "positive": 36,
+        "negative": 162,
+        "decisions": 194,
+        "coverage": 0.9797979797979798,
+        "examples": {
+          "correct_links": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "score": 0.582945772483572,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "link"
+            }
+          ],
+          "missed_links": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": 0.0300270325183841,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/P96RRA4HTS.pdf#page=1",
+              "right": "data/corpus/FGCNGHW3Q8.pdf#page=2",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "different"
+            }
+          ],
+          "correct_rejections": [
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZW2VAAFUZR.pdf#page=1",
+              "score": 0.013635483714321371,
+              "features": {
+                "id_similarity": 0.8333333333333334,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/9A9B25T6WV.pdf#page=1",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/8MTJ97LPFH.pdf#page=2",
+              "score": 0.11247590291929561,
+              "features": {
+                "id_similarity": 0.0,
+                "id_exact": 0,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 1,
+                "missing_plot": 1,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            },
+            {
+              "left": "data/corpus/G8R8YX9Y7I.pdf#page=1",
+              "right": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "score": 0.013345041798412574,
+              "features": {
+                "id_similarity": 0.9230769230769231,
+                "id_exact": 0,
+                "address_similarity": 0.9565217391304348,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 0,
+              "decision": "different"
+            }
+          ],
+          "review_positive": [
+            {
+              "left": "data/corpus/ZLEWP7389B.pdf#page=1",
+              "right": "data/corpus/L9U19UG859.pdf#page=1",
+              "score": 0.25453011845982687,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/UDMOJJRMWR.pdf#page=1",
+              "right": "data/corpus/EFB34Q3ISR.pdf#page=1",
+              "score": 0.25453011845982687,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/DVRY2UDR8B.pdf#page=1",
+              "right": "data/corpus/GCWKSI767U.pdf#page=1",
+              "score": 0.25453011845982687,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            },
+            {
+              "left": "data/corpus/L0X77DNEUS.pdf#page=1",
+              "right": "data/corpus/7QSJH809BK.pdf#page=1",
+              "score": 0.25453011845982687,
+              "features": {
+                "id_similarity": 1.0,
+                "id_exact": 1,
+                "address_similarity": 1.0,
+                "plot_exact": 0,
+                "pin_exact": 1,
+                "missing_id": 0,
+                "missing_plot": 0,
+                "missing_address": 0,
+                "missing_pin": 0
+              },
+              "truth": 1,
+              "decision": "review"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

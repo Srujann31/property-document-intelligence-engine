@@ -1,0 +1,3203 @@
+{
+  "inventory": {
+    "train": {
+      "documents": 96,
+      "properties": 24,
+      "pages": 120,
+      "positives": 144,
+      "negatives": 480,
+      "hard_negatives": 384
+    },
+    "validation": {
+      "documents": 36,
+      "properties": 9,
+      "pages": 45,
+      "positives": 54,
+      "negatives": 180,
+      "hard_negatives": 144
+    },
+    "test": {
+      "documents": 48,
+      "properties": 12,
+      "pages": 60,
+      "positives": 72,
+      "negatives": 240,
+      "hard_negatives": 192
+    }
+  },
+  "validation": {
+    "Logistic Regression": {
+      "lower": 0.45,
+      "upper": 0.65,
+      "counts": {
+        "same_link": 38,
+        "same_review": 14,
+        "same_different": 2,
+        "different_link": 0,
+        "different_review": 34,
+        "different_different": 146
+      },
+      "cost": 54,
+      "coverage": 0.7948717948717949,
+      "at_half": {
+        "accuracy": 0.9658119658119658,
+        "precision": 0.96,
+        "recall": 0.8888888888888888,
+        "f1": 0.9230769230769231,
+        "confusion_matrix": [
+          [
+            178,
+            2
+          ],
+          [
+            6,
+            48
+          ]
+        ]
+      }
+    },
+    "Random Forest": {
+      "lower": 0.45,
+      "upper": 0.75,
+      "counts": {
+        "same_link": 40,
+        "same_review": 13,
+        "same_different": 1,
+        "different_link": 0,
+        "different_review": 35,
+        "different_different": 145
+      },
+      "cost": 51,
+      "coverage": 0.7948717948717949,
+      "at_half": {
+        "accuracy": 0.9487179487179487,
+        "precision": 0.85,
+        "recall": 0.9444444444444444,
+        "f1": 0.8947368421052632,
+        "confusion_matrix": [
+          [
+            171,
+            9
+          ],
+          [
+            3,
+            51
+          ]
+        ]
+      }
+    }
+  },
+  "model": {
+    "algorithm": "Random Forest",
+    "artifact": "forest.joblib",
+    "features": [
+      "id_exact",
+      "id_similarity",
+      "plot_exact",
+      "survey_exact",
+      "pin_exact",
+      "address_similarity",
+      "address_semantic",
+      "name_exact",
+      "name_similarity",
+      "area_relative_difference",
+      "id_conflict",
+      "plot_conflict",
+      "survey_conflict",
+      "missing_id",
+      "missing_plot",
+      "missing_survey",
+      "missing_pin",
+      "missing_address",
+      "missing_name",
+      "missing_area"
+    ],
+    "lower": 0.45,
+    "upper": 0.75,
+    "seed": 420315
+  },
+  "matching": {
+    "Majority class": {
+      "accuracy": 0.7692307692307693,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix": [
+        [
+          240,
+          0
+        ],
+        [
+          72,
+          0
+        ]
+      ],
+      "inference_ms_per_pair": 0.00033846155043321254,
+      "errors": {
+        "false_positive": [],
+        "false_negative": [
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "03581d31a551a2.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "6ee7c9a05fb73a.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "03581d31a551a2.pdf",
+            "right": "6ee7c9a05fb73a.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "03581d31a551a2.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ]
+      }
+    },
+    "Exact matching": {
+      "accuracy": 0.8974358974358975,
+      "precision": 0.8846153846153846,
+      "recall": 0.6388888888888888,
+      "f1": 0.7419354838709677,
+      "confusion_matrix": [
+        [
+          234,
+          6
+        ],
+        [
+          26,
+          46
+        ]
+      ],
+      "inference_ms_per_pair": 0.00024839746168790717,
+      "errors": {
+        "false_positive": [
+          {
+            "left": "0c4466bcc1b765.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "1d122b783a099f.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b264b8a7b40c5a.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "d9ef9db9fd88e9.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "1531712054db82.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ],
+        "false_negative": [
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "03581d31a551a2.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "6ee7c9a05fb73a.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "d10a6655930898.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "34f821d42cca1d.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ]
+      }
+    },
+    "Existing candidate rule": {
+      "accuracy": 0.3525641025641026,
+      "precision": 0.26277372262773724,
+      "recall": 1.0,
+      "f1": 0.4161849710982659,
+      "confusion_matrix": [
+        [
+          38,
+          202
+        ],
+        [
+          0,
+          72
+        ]
+      ],
+      "inference_ms_per_pair": 0.0002740384493685829,
+      "errors": {
+        "false_positive": [
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "d10a6655930898.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "34f821d42cca1d.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "136a0f75a6fb73.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "b5df89491ad9f8.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ],
+        "false_negative": []
+      }
+    },
+    "Existing exact-ID baseline": {
+      "accuracy": 0.875,
+      "precision": 0.8666666666666667,
+      "recall": 0.5416666666666666,
+      "f1": 0.6666666666666666,
+      "confusion_matrix": [
+        [
+          234,
+          6
+        ],
+        [
+          33,
+          39
+        ]
+      ],
+      "inference_ms_per_pair": 0.00035737181091322924,
+      "errors": {
+        "false_positive": [
+          {
+            "left": "0c4466bcc1b765.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "1d122b783a099f.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "b264b8a7b40c5a.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "d9ef9db9fd88e9.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "1531712054db82.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ],
+        "false_negative": [
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "03581d31a551a2.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "6ee7c9a05fb73a.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "d10a6655930898.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "34f821d42cca1d.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ]
+      }
+    },
+    "Previous logistic model": {
+      "accuracy": 0.9198717948717948,
+      "precision": 0.9272727272727272,
+      "recall": 0.7083333333333334,
+      "f1": 0.8031496062992126,
+      "confusion_matrix": [
+        [
+          236,
+          4
+        ],
+        [
+          21,
+          51
+        ]
+      ],
+      "inference_ms_per_pair": 0.10791666668060665,
+      "errors": {
+        "false_positive": [
+          {
+            "left": "1d122b783a099f.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "d9ef9db9fd88e9.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "1531712054db82.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "db0c9f20e8910a.pdf",
+            "right": "3de4fff795ef8f.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ],
+        "false_negative": [
+          {
+            "left": "6ee7c9a05fb73a.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "d10a6655930898.pdf",
+            "right": "136a0f75a6fb73.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "d10a6655930898.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "34f821d42cca1d.pdf",
+            "right": "136a0f75a6fb73.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          },
+          {
+            "left": "34f821d42cca1d.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": null,
+            "features": null
+          }
+        ]
+      }
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9198717948717948,
+      "precision": 0.8405797101449275,
+      "recall": 0.8055555555555556,
+      "f1": 0.8226950354609929,
+      "confusion_matrix": [
+        [
+          229,
+          11
+        ],
+        [
+          14,
+          58
+        ]
+      ],
+      "inference_ms_per_pair": 0.0008759615388370525,
+      "review_policy": {
+        "counts": {
+          "same_link": 50,
+          "same_review": 13,
+          "same_different": 9,
+          "different_link": 0,
+          "different_review": 48,
+          "different_different": 192
+        },
+        "cost": 88,
+        "coverage": 0.8044871794871795
+      },
+      "errors": {
+        "false_positive": [
+          {
+            "left": "b47fdb91260bbf.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.58521851844319,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 1,
+              "name_similarity": 1.0,
+              "area_relative_difference": 0.020242568055100066,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "03581d31a551a2.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.5877570641900159,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 1
+            }
+          },
+          {
+            "left": "6ee7c9a05fb73a.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.58521851844319,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 1,
+              "name_similarity": 1.0,
+              "area_relative_difference": 0.020242568055100066,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "7797e19c85f73e.pdf",
+            "right": "b061f396527eb2.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.5911127196699012,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 1,
+              "name_similarity": 1.0,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 1
+            }
+          },
+          {
+            "left": "ce18cf724750b4.pdf",
+            "right": "b061f396527eb2.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.5877570641900159,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 1
+            }
+          }
+        ],
+        "false_negative": [
+          {
+            "left": "6ee7c9a05fb73a.pdf",
+            "right": "4839c17126f782.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.4302379579081931,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 0,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 1,
+              "name_similarity": 1.0,
+              "area_relative_difference": 0.00029839641245590193,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 1,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "d10a6655930898.pdf",
+            "right": "136a0f75a6fb73.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.3440829414845231,
+            "features": {
+              "id_exact": 1,
+              "id_similarity": 1.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.0,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 1,
+              "survey_conflict": 0,
+              "missing_id": 0,
+              "missing_plot": 0,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 1,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "34f821d42cca1d.pdf",
+            "right": "136a0f75a6fb73.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.3440693250961764,
+            "features": {
+              "id_exact": 1,
+              "id_similarity": 1.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.0,
+              "area_relative_difference": 0.00011056602883499765,
+              "id_conflict": 0,
+              "plot_conflict": 1,
+              "survey_conflict": 0,
+              "missing_id": 0,
+              "missing_plot": 0,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 1,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "136a0f75a6fb73.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.3673129190518584,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.0,
+              "area_relative_difference": 0.00011056602883499765,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 1,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "ce18cf724750b4.pdf",
+            "right": "eb75b0c0e2549a.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.47114572130451,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 0,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          }
+        ]
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.9583333333333334,
+      "precision": 0.8734177215189873,
+      "recall": 0.9583333333333334,
+      "f1": 0.9139072847682119,
+      "confusion_matrix": [
+        [
+          230,
+          10
+        ],
+        [
+          3,
+          69
+        ]
+      ],
+      "inference_ms_per_pair": 0.03837275639503227,
+      "review_policy": {
+        "counts": {
+          "same_link": 50,
+          "same_review": 19,
+          "same_different": 3,
+          "different_link": 0,
+          "different_review": 44,
+          "different_different": 196
+        },
+        "cost": 72,
+        "coverage": 0.7980769230769231
+      },
+      "errors": {
+        "false_positive": [
+          {
+            "left": "03581d31a551a2.pdf",
+            "right": "afa6bb254a8e9d.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.7290355532300147,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 1
+            }
+          },
+          {
+            "left": "7797e19c85f73e.pdf",
+            "right": "b061f396527eb2.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.6625490076840453,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 1,
+              "name_similarity": 1.0,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 1
+            }
+          },
+          {
+            "left": "ce18cf724750b4.pdf",
+            "right": "2899a785786855.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.561270761238389,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 0,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 7.389571549031958e-05,
+              "id_conflict": 0,
+              "plot_conflict": 1,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 0,
+              "missing_survey": 1,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "ce18cf724750b4.pdf",
+            "right": "61f469dc4491f0.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.563335786198356,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 0.9629629629629629,
+              "address_semantic": 0.8848724365234375,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 7.389571549031958e-05,
+              "id_conflict": 0,
+              "plot_conflict": 1,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 0,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "ce18cf724750b4.pdf",
+            "right": "b061f396527eb2.pdf",
+            "match": 0,
+            "nearby": true,
+            "score": 0.7290355532300147,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.0,
+              "plot_exact": 0,
+              "survey_exact": 1,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 1.0,
+              "name_exact": 0,
+              "name_similarity": 0.9,
+              "area_relative_difference": 0.0,
+              "id_conflict": 0,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 1,
+              "missing_plot": 1,
+              "missing_survey": 0,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 1
+            }
+          }
+        ],
+        "false_negative": [
+          {
+            "left": "b1b6b7ad03dba9.pdf",
+            "right": "b9868e4ba1cf60.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.14352309705141514,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.8,
+              "plot_exact": 0,
+              "survey_exact": 0,
+              "pin_exact": 0,
+              "address_similarity": 0.9545454545454546,
+              "address_semantic": 0.8724748492240906,
+              "name_exact": 0,
+              "name_similarity": 0.0,
+              "area_relative_difference": 8.404346820809008e-05,
+              "id_conflict": 1,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 0,
+              "missing_plot": 1,
+              "missing_survey": 1,
+              "missing_pin": 1,
+              "missing_address": 0,
+              "missing_name": 1,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "802721e4908ca7.pdf",
+            "right": "db0c9f20e8910a.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.4018300507480634,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.8,
+              "plot_exact": 0,
+              "survey_exact": 0,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 0.9999999403953552,
+              "name_exact": 1,
+              "name_similarity": 1.0,
+              "area_relative_difference": 0.00014642245113154467,
+              "id_conflict": 1,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 0,
+              "missing_plot": 1,
+              "missing_survey": 1,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 0,
+              "missing_area": 0
+            }
+          },
+          {
+            "left": "b30d5f38d85861.pdf",
+            "right": "db0c9f20e8910a.pdf",
+            "match": 1,
+            "nearby": true,
+            "score": 0.2632193530311001,
+            "features": {
+              "id_exact": 0,
+              "id_similarity": 0.8,
+              "plot_exact": 0,
+              "survey_exact": 0,
+              "pin_exact": 1,
+              "address_similarity": 1.0,
+              "address_semantic": 0.9999999403953552,
+              "name_exact": 0,
+              "name_similarity": 0.0,
+              "area_relative_difference": 0.00014642245113154467,
+              "id_conflict": 1,
+              "plot_conflict": 0,
+              "survey_conflict": 0,
+              "missing_id": 0,
+              "missing_plot": 1,
+              "missing_survey": 1,
+              "missing_pin": 0,
+              "missing_address": 0,
+              "missing_name": 1,
+              "missing_area": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "warm_features_ms_per_pair": 0.2773048077077151,
+  "search": {
+    "query_count": 18,
+    "passages": 163,
+    "index_ms": 1856.3936999998987,
+    "methods": {
+      "keyword": {
+        "recall_at_1": 0.1443528693528694,
+        "recall_at_5": 0.5916056166056166,
+        "recall_at_10": 0.842999592999593,
+        "rr": 0.9143518518518517,
+        "ms": 9.046488891019383,
+        "queries": [
+          {
+            "query": "Show properties near Ibis Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 10.76170000305865,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "6ee7c9a05fb73a.pdf",
+                1
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "136a0f75a6fb73.pdf",
+                1
+              ],
+              [
+                "b5df89491ad9f8.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 19/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 11.748600009013899,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.7142857142857143,
+            "recall_at_10": 0.8571428571428571,
+            "top5": [
+              [
+                "03581d31a551a2.pdf",
+                1
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ],
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "136a0f75a6fb73.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Saffron Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 12.074300000676885,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "7e145b2af9d68e.pdf",
+                1
+              ],
+              [
+                "5a8c19129568fc.pdf",
+                1
+              ],
+              [
+                "2899a785786855.pdf",
+                1
+              ],
+              [
+                "7797e19c85f73e.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 20/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 10.876700005610473,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.7142857142857143,
+            "recall_at_10": 0.8571428571428571,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "7797e19c85f73e.pdf",
+                1
+              ],
+              [
+                "61f469dc4491f0.pdf",
+                2
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ],
+              [
+                "5a8c19129568fc.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Pine Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 9.111999999731779,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "a839a610e8299b.pdf",
+                1
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "d0068ecec94b44.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 22/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 13.804499991238117,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.5714285714285714,
+            "recall_at_10": 0.8571428571428571,
+            "top5": [
+              [
+                "79fbaaf969f823.pdf",
+                2
+              ],
+              [
+                "d0068ecec94b44.pdf",
+                2
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "0c4466bcc1b765.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Teak Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 9.525400004349649,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "c273ed9170146c.pdf",
+                1
+              ],
+              [
+                "9f056715399df3.pdf",
+                1
+              ],
+              [
+                "3de4fff795ef8f.pdf",
+                1
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 30/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 10.809999992488883,
+            "recall_at_1": 0.2,
+            "recall_at_5": 0.8,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "fc0ce1a38c691e.pdf",
+                1
+              ],
+              [
+                "3b583d2582cee0.pdf",
+                1
+              ],
+              [
+                "8adfc2aa874347.pdf",
+                2
+              ],
+              [
+                "b30d5f38d85861.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Shalini Nair",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 3.860900003928691,
+            "recall_at_1": 0.07692307692307693,
+            "recall_at_5": 0.38461538461538464,
+            "recall_at_10": 0.7692307692307693,
+            "top5": [
+              [
+                "a839a610e8299b.pdf",
+                1
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "802721e4908ca7.pdf",
+                2
+              ],
+              [
+                "9f056715399df3.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Sia Das",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 2.9396000027190894,
+            "recall_at_1": 0.16666666666666666,
+            "recall_at_5": 0.8333333333333334,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "bbb5f5d2727bec.pdf",
+                1
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "d9ef9db9fd88e9.pdf",
+                1
+              ],
+              [
+                "1531712054db82.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Dev Roy",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 4.462600001716055,
+            "recall_at_1": 0.5,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "c273ed9170146c.pdf",
+                1
+              ],
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "34f821d42cca1d.pdf",
+                1
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Mira Dev",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 2.977399999508634,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.7142857142857143,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "6ee7c9a05fb73a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find evidence of conflicting property ownership details",
+            "first_relevant_rank": 3,
+            "rr": 0.3333333333333333,
+            "ms": 8.797199989203364,
+            "recall_at_1": 0.0,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "7e145b2af9d68e.pdf",
+                1
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "c273ed9170146c.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Two parcel reference numbers recorded for one entry",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 8.94960000005085,
+            "recall_at_1": 0.5,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "802721e4908ca7.pdf",
+                2
+              ],
+              [
+                "60b0fb0bf95dd5.pdf",
+                1
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Evidence of a property transaction",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 9.15710000845138,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "b5df89491ad9f8.pdf",
+                1
+              ],
+              [
+                "2899a785786855.pdf",
+                1
+              ],
+              [
+                "d9ef9db9fd88e9.pdf",
+                1
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ],
+              [
+                "d0068ecec94b44.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Find the municipal assessment for a parcel",
+            "first_relevant_rank": 8,
+            "rr": 0.125,
+            "ms": 10.183500009588897,
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.0,
+            "recall_at_10": 0.25,
+            "top5": [
+              [
+                "60b0fb0bf95dd5.pdf",
+                1
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Find the parcel subdivision and cadastral plan",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 12.352500009001233,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ],
+              [
+                "6ee7c9a05fb73a.pdf",
+                1
+              ],
+              [
+                "b42723c2b6af2e.pdf",
+                1
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "b30d5f38d85861.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find a recorded charge or release",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 10.443200008012354,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.5833333333333334,
+            "top5": [
+              [
+                "60b0fb0bf95dd5.pdf",
+                1
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      "semantic": {
+        "recall_at_1": 0.11273911273911273,
+        "recall_at_5": 0.39173789173789175,
+        "recall_at_10": 0.5953805453805453,
+        "rr": 0.8356481481481483,
+        "ms": 16.183672218984512,
+        "queries": [
+          {
+            "query": "Show properties near Ibis Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.9879999991972,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.16666666666666666,
+            "recall_at_10": 0.25,
+            "top5": [
+              [
+                "b69dff4970a8d1.pdf",
+                2
+              ],
+              [
+                "34f821d42cca1d.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 19/2",
+            "first_relevant_rank": 8,
+            "rr": 0.125,
+            "ms": 14.914400002453476,
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.0,
+            "recall_at_10": 0.14285714285714285,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "3de4fff795ef8f.pdf",
+                1
+              ],
+              [
+                "b69dff4970a8d1.pdf",
+                2
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Saffron Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.188299992587417,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.3333333333333333,
+            "recall_at_10": 0.3333333333333333,
+            "top5": [
+              [
+                "ce18cf724750b4.pdf",
+                1
+              ],
+              [
+                "61f469dc4491f0.pdf",
+                2
+              ],
+              [
+                "a5663ace74f5e7.pdf",
+                2
+              ],
+              [
+                "2899a785786855.pdf",
+                1
+              ],
+              [
+                "34f821d42cca1d.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 20/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 17.57989999896381,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.14285714285714285,
+            "recall_at_10": 0.5714285714285714,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "3de4fff795ef8f.pdf",
+                1
+              ],
+              [
+                "b69dff4970a8d1.pdf",
+                2
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Pine Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.472599989152513,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "8ca494607c2350.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "79fbaaf969f823.pdf",
+                2
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 22/2",
+            "first_relevant_rank": 2,
+            "rr": 0.5,
+            "ms": 14.3062999995891,
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.14285714285714285,
+            "recall_at_10": 0.2857142857142857,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "b69dff4970a8d1.pdf",
+                2
+              ],
+              [
+                "3de4fff795ef8f.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Teak Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.063200000440702,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.25,
+            "recall_at_10": 0.4166666666666667,
+            "top5": [
+              [
+                "1531712054db82.pdf",
+                1
+              ],
+              [
+                "9f056715399df3.pdf",
+                1
+              ],
+              [
+                "8adfc2aa874347.pdf",
+                2
+              ],
+              [
+                "ce18cf724750b4.pdf",
+                1
+              ],
+              [
+                "8ca494607c2350.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 30/2",
+            "first_relevant_rank": 6,
+            "rr": 0.16666666666666666,
+            "ms": 17.12349998706486,
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.0,
+            "recall_at_10": 0.4,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "3de4fff795ef8f.pdf",
+                1
+              ],
+              [
+                "b69dff4970a8d1.pdf",
+                2
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Shalini Nair",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 14.055599996936508,
+            "recall_at_1": 0.07692307692307693,
+            "recall_at_5": 0.38461538461538464,
+            "recall_at_10": 0.7692307692307693,
+            "top5": [
+              [
+                "802721e4908ca7.pdf",
+                2
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "fc0ce1a38c691e.pdf",
+                1
+              ],
+              [
+                "d0068ecec94b44.pdf",
+                2
+              ],
+              [
+                "0c4466bcc1b765.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Sia Das",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 14.757999990251847,
+            "recall_at_1": 0.16666666666666666,
+            "recall_at_5": 0.6666666666666666,
+            "recall_at_10": 0.6666666666666666,
+            "top5": [
+              [
+                "bbb5f5d2727bec.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "d9ef9db9fd88e9.pdf",
+                1
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Dev Roy",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.014399992651306,
+            "recall_at_1": 0.5,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "c273ed9170146c.pdf",
+                1
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "a839a610e8299b.pdf",
+                1
+              ],
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Mira Dev",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 16.541499993763864,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.7142857142857143,
+            "recall_at_10": 0.7142857142857143,
+            "top5": [
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ],
+              [
+                "03581d31a551a2.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find evidence of conflicting property ownership details",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 18.027099999017082,
+            "recall_at_1": 0.3333333333333333,
+            "recall_at_5": 0.6666666666666666,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "c273ed9170146c.pdf",
+                1
+              ],
+              [
+                "bbb5f5d2727bec.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "7e145b2af9d68e.pdf",
+                1
+              ],
+              [
+                "5e667f70b13ddc.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Two parcel reference numbers recorded for one entry",
+            "first_relevant_rank": 4,
+            "rr": 0.25,
+            "ms": 20.31419999548234,
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.5,
+            "recall_at_10": 0.5,
+            "top5": [
+              [
+                "da35cc1bdd31fa.pdf",
+                1
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "136a0f75a6fb73.pdf",
+                1
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "5a8c19129568fc.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Evidence of a property transaction",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 18.26680000522174,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.6666666666666666,
+            "top5": [
+              [
+                "5e667f70b13ddc.pdf",
+                1
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "802721e4908ca7.pdf",
+                2
+              ],
+              [
+                "2899a785786855.pdf",
+                1
+              ],
+              [
+                "0c4466bcc1b765.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find the municipal assessment for a parcel",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 16.285499994410202,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "8adfc2aa874347.pdf",
+                2
+              ],
+              [
+                "ce18cf724750b4.pdf",
+                1
+              ],
+              [
+                "3b583d2582cee0.pdf",
+                1
+              ],
+              [
+                "8ca494607c2350.pdf",
+                1
+              ],
+              [
+                "79fbaaf969f823.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Find the parcel subdivision and cadastral plan",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 17.54889999574516,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.75,
+            "top5": [
+              [
+                "b42723c2b6af2e.pdf",
+                1
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "b30d5f38d85861.pdf",
+                1
+              ],
+              [
+                "6ee7c9a05fb73a.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find a recorded charge or release",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 14.857900008792058,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.5833333333333334,
+            "top5": [
+              [
+                "60b0fb0bf95dd5.pdf",
+                1
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "a839a610e8299b.pdf",
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "hybrid": {
+        "recall_at_1": 0.1595645095645096,
+        "recall_at_5": 0.5138278388278388,
+        "recall_at_10": 0.7447191697191697,
+        "rr": 0.9722222222222222,
+        "ms": 16.451005556316684,
+        "queries": [
+          {
+            "query": "Show properties near Ibis Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.03670000238344,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.5,
+            "top5": [
+              [
+                "6ee7c9a05fb73a.pdf",
+                1
+              ],
+              [
+                "b69dff4970a8d1.pdf",
+                2
+              ],
+              [
+                "34f821d42cca1d.pdf",
+                1
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "b5df89491ad9f8.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 19/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.195499989204109,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.42857142857142855,
+            "recall_at_10": 0.42857142857142855,
+            "top5": [
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "03581d31a551a2.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Saffron Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 14.243600002373569,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "2899a785786855.pdf",
+                1
+              ],
+              [
+                "ce18cf724750b4.pdf",
+                1
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "61f469dc4491f0.pdf",
+                2
+              ],
+              [
+                "7e145b2af9d68e.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 20/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.624500010744669,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.2857142857142857,
+            "recall_at_10": 0.2857142857142857,
+            "top5": [
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "7797e19c85f73e.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ],
+              [
+                "fc0ce1a38c691e.pdf",
+                1
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Pine Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 14.69389999692794,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "8ca494607c2350.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 22/2",
+            "first_relevant_rank": 2,
+            "rr": 0.5,
+            "ms": 20.818500008317642,
+            "recall_at_1": 0.0,
+            "recall_at_5": 0.2857142857142857,
+            "recall_at_10": 0.5714285714285714,
+            "top5": [
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ],
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "d0068ecec94b44.pdf",
+                2
+              ],
+              [
+                "fc0ce1a38c691e.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Show properties near Teak Road",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.281499989214353,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "9f056715399df3.pdf",
+                1
+              ],
+              [
+                "1531712054db82.pdf",
+                1
+              ],
+              [
+                "8adfc2aa874347.pdf",
+                2
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Find documents mentioning survey number 30/2",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 16.786899999715388,
+            "recall_at_1": 0.2,
+            "recall_at_5": 0.4,
+            "recall_at_10": 0.6,
+            "top5": [
+              [
+                "fc0ce1a38c691e.pdf",
+                1
+              ],
+              [
+                "3b583d2582cee0.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Shalini Nair",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 16.06480000191368,
+            "recall_at_1": 0.07692307692307693,
+            "recall_at_5": 0.38461538461538464,
+            "recall_at_10": 0.7692307692307693,
+            "top5": [
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "802721e4908ca7.pdf",
+                2
+              ],
+              [
+                "a839a610e8299b.pdf",
+                1
+              ],
+              [
+                "fc0ce1a38c691e.pdf",
+                1
+              ],
+              [
+                "fc94fcced8d95a.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Sia Das",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 13.428500009467825,
+            "recall_at_1": 0.16666666666666666,
+            "recall_at_5": 0.8333333333333334,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "bbb5f5d2727bec.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "d9ef9db9fd88e9.pdf",
+                1
+              ],
+              [
+                "daa3ac8ed8af6c.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Dev Roy",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 14.505600003758445,
+            "recall_at_1": 0.5,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "b264b8a7b40c5a.pdf",
+                1
+              ],
+              [
+                "c273ed9170146c.pdf",
+                1
+              ],
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find documents associated with Mira Dev",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.738500005681999,
+            "recall_at_1": 0.14285714285714285,
+            "recall_at_5": 0.7142857142857143,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "afa6bb254a8e9d.pdf",
+                2
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "d10a6655930898.pdf",
+                1
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "03581d31a551a2.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find evidence of conflicting property ownership details",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 17.776900000171736,
+            "recall_at_1": 0.3333333333333333,
+            "recall_at_5": 0.6666666666666666,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "c273ed9170146c.pdf",
+                1
+              ],
+              [
+                "7e145b2af9d68e.pdf",
+                1
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ],
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "a839a610e8299b.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Two parcel reference numbers recorded for one entry",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 15.900900005362928,
+            "recall_at_1": 0.5,
+            "recall_at_5": 1.0,
+            "recall_at_10": 1.0,
+            "top5": [
+              [
+                "db0c9f20e8910a.pdf",
+                1
+              ],
+              [
+                "da35cc1bdd31fa.pdf",
+                1
+              ],
+              [
+                "802721e4908ca7.pdf",
+                2
+              ],
+              [
+                "b47fdb91260bbf.pdf",
+                2
+              ],
+              [
+                "b9868e4ba1cf60.pdf",
+                2
+              ]
+            ]
+          },
+          {
+            "query": "Evidence of a property transaction",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 16.447499991045333,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.3333333333333333,
+            "recall_at_10": 0.6666666666666666,
+            "top5": [
+              [
+                "2899a785786855.pdf",
+                1
+              ],
+              [
+                "b5df89491ad9f8.pdf",
+                1
+              ],
+              [
+                "a839a610e8299b.pdf",
+                1
+              ],
+              [
+                "5e667f70b13ddc.pdf",
+                1
+              ],
+              [
+                "d9ef9db9fd88e9.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find the municipal assessment for a parcel",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 18.593299988424405,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.6666666666666666,
+            "top5": [
+              [
+                "8adfc2aa874347.pdf",
+                2
+              ],
+              [
+                "ce18cf724750b4.pdf",
+                1
+              ],
+              [
+                "3b583d2582cee0.pdf",
+                1
+              ],
+              [
+                "8ca494607c2350.pdf",
+                1
+              ],
+              [
+                "03581d31a551a2.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find the parcel subdivision and cadastral plan",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 18.836100003682077,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.8333333333333334,
+            "top5": [
+              [
+                "b42723c2b6af2e.pdf",
+                1
+              ],
+              [
+                "b1b6b7ad03dba9.pdf",
+                1
+              ],
+              [
+                "6ee7c9a05fb73a.pdf",
+                1
+              ],
+              [
+                "1d122b783a099f.pdf",
+                1
+              ],
+              [
+                "b30d5f38d85861.pdf",
+                1
+              ]
+            ]
+          },
+          {
+            "query": "Find a recorded charge or release",
+            "first_relevant_rank": 1,
+            "rr": 1.0,
+            "ms": 21.144900005310774,
+            "recall_at_1": 0.08333333333333333,
+            "recall_at_5": 0.4166666666666667,
+            "recall_at_10": 0.5833333333333334,
+            "top5": [
+              [
+                "60b0fb0bf95dd5.pdf",
+                1
+              ],
+              [
+                "b061f396527eb2.pdf",
+                1
+              ],
+              [
+                "4839c17126f782.pdf",
+                1
+              ],
+              [
+                "4131aaae9eb984.pdf",
+                2
+              ],
+              [
+                "eb75b0c0e2549a.pdf",
+                2
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "extraction": {
+    "fields": {
+      "all": {
+        "property_address": {
+          "gold": 48,
+          "extracted": 48,
+          "correct": 48,
+          "raw_exact": 48,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pin": {
+          "gold": 47,
+          "extracted": 47,
+          "correct": 46,
+          "raw_exact": 46,
+          "precision": 0.9787234042553191,
+          "recall": 0.9787234042553191,
+          "f1": 0.9787234042553191
+        },
+        "survey": {
+          "gold": 38,
+          "extracted": 38,
+          "correct": 38,
+          "raw_exact": 38,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "area": {
+          "gold": 40,
+          "extracted": 40,
+          "correct": 40,
+          "raw_exact": 34,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "registration_date": {
+          "gold": 47,
+          "extracted": 46,
+          "correct": 46,
+          "raw_exact": 46,
+          "precision": 1.0,
+          "recall": 0.9787234042553191,
+          "f1": 0.989247311827957
+        },
+        "plot": {
+          "gold": 37,
+          "extracted": 37,
+          "correct": 35,
+          "raw_exact": 35,
+          "precision": 0.9459459459459459,
+          "recall": 0.9459459459459459,
+          "f1": 0.9459459459459459
+        },
+        "owner": {
+          "gold": 33,
+          "extracted": 33,
+          "correct": 31,
+          "raw_exact": 31,
+          "precision": 0.9393939393939394,
+          "recall": 0.9393939393939394,
+          "f1": 0.9393939393939394
+        },
+        "document_type": {
+          "gold": 48,
+          "extracted": 48,
+          "correct": 48,
+          "raw_exact": 48,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "property_id": {
+          "gold": 38,
+          "extracted": 38,
+          "correct": 38,
+          "raw_exact": 38,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "assessed_party": {
+          "gold": 10,
+          "extracted": 10,
+          "correct": 10,
+          "raw_exact": 10,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "embedded": {
+        "pin": {
+          "gold": 24,
+          "extracted": 24,
+          "correct": 24,
+          "raw_exact": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "survey": {
+          "gold": 19,
+          "extracted": 19,
+          "correct": 19,
+          "raw_exact": 19,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "plot": {
+          "gold": 19,
+          "extracted": 19,
+          "correct": 19,
+          "raw_exact": 19,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "registration_date": {
+          "gold": 24,
+          "extracted": 24,
+          "correct": 24,
+          "raw_exact": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "property_id": {
+          "gold": 19,
+          "extracted": 19,
+          "correct": 19,
+          "raw_exact": 19,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "owner": {
+          "gold": 13,
+          "extracted": 13,
+          "correct": 13,
+          "raw_exact": 13,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "document_type": {
+          "gold": 24,
+          "extracted": 24,
+          "correct": 24,
+          "raw_exact": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "property_address": {
+          "gold": 24,
+          "extracted": 24,
+          "correct": 24,
+          "raw_exact": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "area": {
+          "gold": 20,
+          "extracted": 20,
+          "correct": 20,
+          "raw_exact": 20,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "assessed_party": {
+          "gold": 9,
+          "extracted": 9,
+          "correct": 9,
+          "raw_exact": 9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "ocr": {
+        "property_address": {
+          "gold": 24,
+          "extracted": 24,
+          "correct": 24,
+          "raw_exact": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pin": {
+          "gold": 23,
+          "extracted": 23,
+          "correct": 22,
+          "raw_exact": 22,
+          "precision": 0.9565217391304348,
+          "recall": 0.9565217391304348,
+          "f1": 0.9565217391304348
+        },
+        "survey": {
+          "gold": 19,
+          "extracted": 19,
+          "correct": 19,
+          "raw_exact": 19,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "area": {
+          "gold": 20,
+          "extracted": 20,
+          "correct": 20,
+          "raw_exact": 14,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "registration_date": {
+          "gold": 23,
+          "extracted": 22,
+          "correct": 22,
+          "raw_exact": 22,
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1": 0.9777777777777777
+        },
+        "plot": {
+          "gold": 18,
+          "extracted": 18,
+          "correct": 16,
+          "raw_exact": 16,
+          "precision": 0.8888888888888888,
+          "recall": 0.8888888888888888,
+          "f1": 0.8888888888888888
+        },
+        "owner": {
+          "gold": 20,
+          "extracted": 20,
+          "correct": 18,
+          "raw_exact": 18,
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1": 0.9
+        },
+        "document_type": {
+          "gold": 24,
+          "extracted": 24,
+          "correct": 24,
+          "raw_exact": 24,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "property_id": {
+          "gold": 19,
+          "extracted": 19,
+          "correct": 19,
+          "raw_exact": 19,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "assessed_party": {
+          "gold": 1,
+          "extracted": 1,
+          "correct": 1,
+          "raw_exact": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      }
+    },
+    "errors": [
+      {
+        "file": "136a0f75a6fb73.pdf",
+        "page": 1,
+        "method": "ocr",
+        "field": "plot",
+        "gold": [
+          "43/7"
+        ],
+        "observed": [
+          "407"
+        ]
+      },
+      {
+        "file": "0f1aab0af8f2fa.pdf",
+        "page": 1,
+        "method": "ocr",
+        "field": "owner",
+        "gold": [
+          "S. Iyer"
+        ],
+        "observed": [
+          "S. lyer"
+        ]
+      },
+      {
+        "file": "b69dff4970a8d1.pdf",
+        "page": 2,
+        "method": "ocr",
+        "field": "owner",
+        "gold": [
+          "S. N. Iyer"
+        ],
+        "observed": [
+          "S. N. lyer"
+        ]
+      },
+      {
+        "file": "eb75b0c0e2549a.pdf",
+        "page": 2,
+        "method": "ocr",
+        "field": "pin",
+        "gold": [
+          "628123"
+        ],
+        "observed": [
+          "628122"
+        ]
+      },
+      {
+        "file": "5e667f70b13ddc.pdf",
+        "page": 1,
+        "method": "ocr",
+        "field": "registration_date",
+        "gold": [
+          "12 March 2020"
+        ],
+        "observed": []
+      },
+      {
+        "file": "0c4466bcc1b765.pdf",
+        "page": 1,
+        "method": "ocr",
+        "field": "plot",
+        "gold": [
+          "46/2"
+        ],
+        "observed": [
+          "#62"
+        ]
+      }
+    ]
+  },
+  "ocr_routing": {
+    "embedded": 135,
+    "ocr": 90
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "tiny_random_model": true,
+  "forward_backward": [
+    {
+      "source": "data/corpus/2QRHD8651J.pdf#page=1",
+      "method": "embedded",
+      "words": 71,
+      "bio_value_words": 18,
+      "shapes": {
+        "input_ids": [
+          1,
+          512
+        ],
+        "attention_mask": [
+          1,
+          512
+        ],
+        "bbox": [
+          1,
+          512,
+          4
+        ],
+        "labels": [
+          1,
+          512
+        ],
+        "pixel_values": [
+          1,
+          3,
+          224,
+          224
+        ]
+      },
+      "logits": [
+        1,
+        512,
+        25
+      ]
+    },
+    {
+      "source": "data/corpus/DJIJHT9C9R.pdf#page=1",
+      "method": "ocr",
+      "words": 71,
+      "bio_value_words": 18,
+      "shapes": {
+        "input_ids": [
+          1,
+          512
+        ],
+        "attention_mask": [
+          1,
+          512
+        ],
+        "bbox": [
+          1,
+          512,
+          4
+        ],
+        "labels": [
+          1,
+          512
+        ],
+        "pixel_values": [
+          1,
+          3,
+          224,
+          224
+        ]
+      },
+      "logits": [
+        1,
+        512,
+        25
+      ]
+    }
+  ]
+}

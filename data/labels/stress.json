@@ -1,0 +1,3270 @@
+{
+  "seed": 6826,
+  "synthetic": true,
+  "records": [
+    {
+      "source_id": "G8R8YX9Y7I",
+      "file": "G8R8YX9Y7I.pdf",
+      "split": "test",
+      "property": "stress-100-0",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Arun Sen",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  160.7179993391037,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-32/2",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  268.0979987382889,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "P96RRA4HTS",
+      "file": "P96RRA4HTS.pdf",
+      "split": "test",
+      "property": "stress-100-0",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Nila Rao",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  160.6899996995926,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-32/2",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  268.0979987382889,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "FGCNGHW3Q8",
+      "file": "FGCNGHW3Q8.pdf",
+      "split": "test",
+      "property": "stress-100-0",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  171.58199965953827,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  268.0979987382889,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ZW2VAAFUZR",
+      "file": "ZW2VAAFUZR.pdf",
+      "split": "test",
+      "property": "stress-100-1",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Nila Rao",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  156.0279996395111,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-32/7",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  268.0979987382889,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "9A9B25T6WV",
+      "file": "9A9B25T6WV.pdf",
+      "split": "test",
+      "property": "stress-100-1",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  168.4599997997284,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  268.0979987382889,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "8MTJ97LPFH",
+      "file": "8MTJ97LPFH.pdf",
+      "split": "test",
+      "property": "stress-100-1",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  165.37999939918518,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  268.0979987382889,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ZLEWP7389B",
+      "file": "ZLEWP7389B.pdf",
+      "split": "test",
+      "property": "stress-100-2",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  163.7979997396469,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-32/12",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  268.0979987382889,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "L9U19UG859",
+      "file": "L9U19UG859.pdf",
+      "split": "test",
+      "property": "stress-100-2",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  162.2579995393753,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-32/12",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  268.0979987382889,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "EJ0JMAT2VU",
+      "file": "EJ0JMAT2VU.pdf",
+      "split": "test",
+      "property": "stress-100-2",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Ravi Shah",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  174.7179993391037,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  268.0979987382889,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "B1BHLWL06K",
+      "file": "B1BHLWL06K.pdf",
+      "split": "test",
+      "property": "stress-100-3",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  157.59599947929382,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-32/17",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  268.0979987382889,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "OEX774J65V",
+      "file": "OEX774J65V.pdf",
+      "split": "test",
+      "property": "stress-100-3",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Ravi Shah",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  171.59599947929382,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  268.0979987382889,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "XK87XZHXCJ",
+      "file": "XK87XZHXCJ.pdf",
+      "split": "test",
+      "property": "stress-100-3",
+      "block": 100,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Mina Bose",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  176.27199935913086,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "32/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Azalea Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  268.0979987382889,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627100",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "UDMOJJRMWR",
+      "file": "UDMOJJRMWR.pdf",
+      "split": "test",
+      "property": "stress-101-0",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Arun Sen",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  160.7179993391037,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-33/2",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  254.85399901866913,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "EFB34Q3ISR",
+      "file": "EFB34Q3ISR.pdf",
+      "split": "test",
+      "property": "stress-101-0",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Nila Rao",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  160.6899996995926,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-33/2",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  254.85399901866913,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "URNJYP8FSS",
+      "file": "URNJYP8FSS.pdf",
+      "split": "test",
+      "property": "stress-101-0",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  171.58199965953827,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  254.85399901866913,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "EO3EZYNR0Q",
+      "file": "EO3EZYNR0Q.pdf",
+      "split": "test",
+      "property": "stress-101-1",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Nila Rao",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  156.0279996395111,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-33/7",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  254.85399901866913,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "BI0AMJXXLE",
+      "file": "BI0AMJXXLE.pdf",
+      "split": "test",
+      "property": "stress-101-1",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  168.4599997997284,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  254.85399901866913,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "YX8ZNRPCBB",
+      "file": "YX8ZNRPCBB.pdf",
+      "split": "test",
+      "property": "stress-101-1",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  165.37999939918518,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  254.85399901866913,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "UVFYK7A4RV",
+      "file": "UVFYK7A4RV.pdf",
+      "split": "test",
+      "property": "stress-101-2",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  163.7979997396469,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-33/12",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  254.85399901866913,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "XY520D7BGB",
+      "file": "XY520D7BGB.pdf",
+      "split": "test",
+      "property": "stress-101-2",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  162.2579995393753,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-33/12",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  254.85399901866913,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "S6IURUFGFC",
+      "file": "S6IURUFGFC.pdf",
+      "split": "test",
+      "property": "stress-101-2",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Ravi Shah",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  174.7179993391037,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  254.85399901866913,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "7IZ6XO04OE",
+      "file": "7IZ6XO04OE.pdf",
+      "split": "test",
+      "property": "stress-101-3",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  157.59599947929382,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-33/17",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  254.85399901866913,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "GNKQFY93G1",
+      "file": "GNKQFY93G1.pdf",
+      "split": "test",
+      "property": "stress-101-3",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Ravi Shah",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  171.59599947929382,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  254.85399901866913,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "T4GX7OXQYS",
+      "file": "T4GX7OXQYS.pdf",
+      "split": "test",
+      "property": "stress-101-3",
+      "block": 101,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Mina Bose",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  176.27199935913086,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "33/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Briar Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  254.85399901866913,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627101",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DVRY2UDR8B",
+      "file": "DVRY2UDR8B.pdf",
+      "split": "test",
+      "property": "stress-102-0",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Arun Sen",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  160.7179993391037,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-34/2",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  271.2059987783432,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "GCWKSI767U",
+      "file": "GCWKSI767U.pdf",
+      "split": "test",
+      "property": "stress-102-0",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Nila Rao",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  160.6899996995926,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-34/2",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  271.2059987783432,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "NDCCCRFIYO",
+      "file": "NDCCCRFIYO.pdf",
+      "split": "test",
+      "property": "stress-102-0",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  171.58199965953827,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/2",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  271.2059987783432,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "1XXBRGLU9E",
+      "file": "1XXBRGLU9E.pdf",
+      "split": "test",
+      "property": "stress-102-1",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Nila Rao",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  156.0279996395111,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-34/7",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  216.73199915885925,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  140.50199925899506,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  271.2059987783432,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "A3GFDWDSHV",
+      "file": "A3GFDWDSHV.pdf",
+      "split": "test",
+      "property": "stress-102-1",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  168.4599997997284,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  271.2059987783432,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "80TWA5V25S",
+      "file": "80TWA5V25S.pdf",
+      "split": "test",
+      "property": "stress-102-1",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  165.37999939918518,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/7",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  140.50199925899506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "4 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  271.2059987783432,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "L0X77DNEUS",
+      "file": "L0X77DNEUS.pdf",
+      "split": "test",
+      "property": "stress-102-2",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Dev Malik",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  163.7979997396469,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-34/12",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  271.2059987783432,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "7QSJH809BK",
+      "file": "7QSJH809BK.pdf",
+      "split": "test",
+      "property": "stress-102-2",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  162.2579995393753,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-34/12",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  271.2059987783432,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "520BDFN6I0",
+      "file": "520BDFN6I0.pdf",
+      "split": "test",
+      "property": "stress-102-2",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Ravi Shah",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  174.7179993391037,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/12",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  271.2059987783432,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "I8KXPUBIHC",
+      "file": "I8KXPUBIHC.pdf",
+      "split": "test",
+      "property": "stress-102-3",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Transfer deed",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": [
+            {
+              "field": "buyer",
+              "value": "Isha Das",
+              "boxes": [
+                [
+                  102.35199975967407,
+                  156,
+                  157.59599947929382,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "10 March 2023",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "property_id",
+              "value": "TL-34/17",
+              "boxes": [
+                [
+                  168.4879994392395,
+                  248,
+                  224.5159990787506,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  270,
+                  148.2859991788864,
+                  287.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  292,
+                  271.2059987783432,
+                  309.92
+                ],
+                [
+                  172.37999939918518,
+                  310,
+                  239.2859991788864,
+                  327.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  328,
+                  135.82599937915802,
+                  345.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "SFH4FG87PF",
+      "file": "SFH4FG87PF.pdf",
+      "split": "test",
+      "property": "stress-102-3",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Tax assessment",
+      "pages": [
+        {
+          "page": 1,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "owner",
+              "value": "Ravi Shah",
+              "boxes": [
+                [
+                  107.01399981975555,
+                  156,
+                  171.59599947929382,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "11 March 2024",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  271.2059987783432,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "SJ7QBRDEBM",
+      "file": "SJ7QBRDEBM.pdf",
+      "split": "test",
+      "property": "stress-102-3",
+      "block": 102,
+      "layout": "unseen register",
+      "type": "Survey annexure",
+      "pages": [
+        {
+          "page": 1,
+          "route": "embedded",
+          "fields": []
+        },
+        {
+          "page": 2,
+          "route": "ocr",
+          "fields": [
+            {
+              "field": "person",
+              "value": "Mina Bose",
+              "boxes": [
+                [
+                  110.13599967956543,
+                  156,
+                  176.27199935913086,
+                  173.92
+                ]
+              ]
+            },
+            {
+              "field": "document_date",
+              "value": "12 March 2025",
+              "boxes": [
+                [
+                  145.93399941921234,
+                  226,
+                  239.31399881839752,
+                  243.92
+                ]
+              ]
+            },
+            {
+              "field": "plot",
+              "value": "34/17",
+              "boxes": [
+                [
+                  113.2579995393753,
+                  248,
+                  148.2859991788864,
+                  265.92
+                ]
+              ]
+            },
+            {
+              "field": "property_address",
+              "value": "5 Juniper Road, Tara Town",
+              "boxes": [
+                [
+                  172.37999939918518,
+                  270,
+                  271.2059987783432,
+                  287.92
+                ],
+                [
+                  172.37999939918518,
+                  288,
+                  239.2859991788864,
+                  305.92
+                ]
+              ]
+            },
+            {
+              "field": "pin",
+              "value": "627102",
+              "boxes": [
+                [
+                  89.12199985980988,
+                  306,
+                  135.82599937915802,
+                  323.92
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

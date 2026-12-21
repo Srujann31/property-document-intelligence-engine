@@ -1,0 +1,29 @@
+{
+  "algorithm": "Random Forest",
+  "artifact": "forest.joblib",
+  "features": [
+    "id_exact",
+    "id_similarity",
+    "plot_exact",
+    "survey_exact",
+    "pin_exact",
+    "address_similarity",
+    "address_semantic",
+    "name_exact",
+    "name_similarity",
+    "area_relative_difference",
+    "id_conflict",
+    "plot_conflict",
+    "survey_conflict",
+    "missing_id",
+    "missing_plot",
+    "missing_survey",
+    "missing_pin",
+    "missing_address",
+    "missing_name",
+    "missing_area"
+  ],
+  "lower": 0.45,
+  "upper": 0.75,
+  "seed": 420315
+}

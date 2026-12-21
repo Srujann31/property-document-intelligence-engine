@@ -1,0 +1,13 @@
+.venv/
+.venv*/
+.venv312/
+.local/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+data/private/
+

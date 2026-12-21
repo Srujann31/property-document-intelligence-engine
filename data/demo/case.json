@@ -1,0 +1,32 @@
+[
+  {
+    "file": "deed.pdf",
+    "title": "Transfer deed",
+    "featured": false,
+    "comparison": false
+  },
+  {
+    "file": "tax.pdf",
+    "title": "Tax assessment",
+    "featured": false,
+    "comparison": true
+  },
+  {
+    "file": "survey.pdf",
+    "title": "Survey annexure",
+    "featured": true,
+    "comparison": false
+  },
+  {
+    "file": "neighbor.pdf",
+    "title": "Neighboring tax assessment",
+    "featured": false,
+    "comparison": false
+  },
+  {
+    "file": "index.pdf",
+    "title": "Undated parcel index",
+    "featured": false,
+    "comparison": false
+  }
+]

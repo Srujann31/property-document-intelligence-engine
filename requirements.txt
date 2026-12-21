@@ -1,0 +1,9 @@
+PyMuPDF==1.26.6
+Pillow==12.2.0
+numpy==1.26.4
+scikit-learn==1.4.1.post1
+fastapi==0.115.14
+uvicorn==0.34.3
+python-multipart==0.0.26
+onnxruntime==1.23.2
+tokenizers==0.22.2
